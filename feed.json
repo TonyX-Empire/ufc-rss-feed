@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-11-30T07:54:48.781749+00:00",
+  "last_build_date": "2026-11-30T22:19:25.538535+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Search results | UFC",
+      "link": "https://www.ufc.com/news/zuffa-boxing-14-official-fight-card",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-14-official-fight-card",
+      "pubDate": "Mon, 30 Nov 2026 19:08:00 GMT",
+      "published_at": "2026-11-30T19:08:00+00:00",
+      "description": "Latest UFC news: Search results | UFC",
+      "image": "",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Fight By Fight Preview | UFC Saudi Arabia",
+      "link": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+      "guid": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+      "pubDate": "Mon, 30 Nov 2026 18:38:00 GMT",
+      "published_at": "2026-11-30T18:38:00+00:00",
+      "description": "Diving Into The Lineup For December’s First Event In Riyadh, Saudi Arabia",
+      "image": "https://ufc.com/images/styles/card/s3/2026-11/113026-hero-israel-adesanya_GettyImages-2268854249.jpg?itok=RH5K3DXu",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Remembering Eddie Cha (1973-2026)",
       "link": "https://www.ufc.com/news/remembering-eddie-cha-1973-2026",
@@ -81,28 +103,6 @@
       "description": "Handing Out Imaginary Hardware For The Best Performances From The Previous Month Inside The Octagon",
       "image": "https://ufc.com/images/styles/card/s3/2026-11/112326-hero-ciryl-gane-josh-hokit_GettyImages-2305177561.jpg?itok=yMAlneXo",
       "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "The Scorecard | UFC Qatar",
-      "link": "https://www.ufc.com/news/the-scorecard-ufc-qatar-prochazka-vs-stirling",
-      "guid": "https://www.ufc.com/news/the-scorecard-ufc-qatar-prochazka-vs-stirling",
-      "pubDate": "Sun, 22 Nov 2026 23:55:00 GMT",
-      "published_at": "2026-11-22T23:55:00+00:00",
-      "description": "Highlighting The Biggest Winners From UFC Fight Night: Procházka vs Stirling on November 21, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/112226-navajo-stirling-walkout_GettyImages-2306254351.jpg?itok=EBJRs0K6",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Official Scorecards | UFC Qatar",
-      "link": "https://www.ufc.com/news/ufc-qatar-official-scorecards-prochazka-vs-stirling",
-      "guid": "https://www.ufc.com/news/ufc-qatar-official-scorecards-prochazka-vs-stirling",
-      "pubDate": "Sat, 21 Nov 2026 21:04:00 GMT",
-      "published_at": "2026-11-21T21:04:00+00:00",
-      "description": "See How The Judges Score Every Round Of Every Fight From UFC Fight Night: Procházka vs Stirling, Live From ABHA Arena In Doha, Qatar On November 21, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/111426-Bruce-Buffer-HERO-GettyImages-2305160652.jpg?itok=oG4CkzUU",
-      "category": "UFC",
       "source": "UFC"
     }
   ]
