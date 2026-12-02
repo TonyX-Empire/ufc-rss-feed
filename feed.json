@@ -3,9 +3,97 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-01T15:47:06.189593+00:00",
+  "last_build_date": "2026-12-02T15:01:14.265610+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Zuffa Boxing 14 Results + Scorecards",
+      "link": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
+      "pubDate": "Fri, 04 Dec 2026 13:30:00 GMT",
+      "published_at": "2026-12-04T13:30:00+00:00",
+      "description": "Results, Highlights, Scorecards And More From Zuffa Boxing 14: McKenna vs Aleksejevs, Live From The Venue In Riyadh, Saudi Arabia On December 4, 2026",
+      "image": "https://ufc.com/images/styles/card/s3/2026-11/120426-Zuffa-Boxing-14-McKenna-vs-Aleksejevs-EVENT-ART.jpg?itok=vkWJHR-6",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Search results | UFC",
+      "link": "https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-results",
+      "guid": "https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-results",
+      "pubDate": "Fri, 04 Dec 2026 01:00:00 GMT",
+      "published_at": "2026-12-04T01:00:00+00:00",
+      "description": "Latest UFC news: Search results | UFC",
+      "image": "",
+      "category": "UFC BJJ",
+      "source": "UFC"
+    },
+    {
+      "title": "Levan Chokheli | Tailor-Made For The Big Stage",
+      "link": "https://www.ufc.com/news/levan-chokheli-tailor-made-for-the-big-stage-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/levan-chokheli-tailor-made-for-the-big-stage-ufc-saudi-arabia",
+      "pubDate": "Tue, 01 Dec 2026 23:33:00 GMT",
+      "published_at": "2026-12-01T23:33:00+00:00",
+      "description": "Promising Welterweight Levan Chokheli Talks Georgian Style, Country’s Passion For Fighting And His Plans For This Weekend And Beyond Ahead Of UFC Fight Night: Adesanya vs Magomedov",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120126-hero-ufc-saudi-arabia-levan-chokheli-past-arm-raise_GettyImages-2282543491.jpg?itok=U4bqOPkK",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Yaroslav Amosov Does Not Lack Motivation",
+      "link": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+      "pubDate": "Tue, 01 Dec 2026 23:15:00 GMT",
+      "published_at": "2026-12-01T23:15:00+00:00",
+      "description": "Ascending Welterweight Yaroslav Amosov Details All The Elements Driving Him Ahead Of Crucial Clash With Ian Machado Garry",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120126-hero-yaroslav-amosov_GettyImages-2275370750.jpg?itok=e5SXHR1Q",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Updates To UFC Saudi Arabia",
+      "link": "https://www.ufc.com/news/updates-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/updates-ufc-saudi-arabia",
+      "pubDate": "Tue, 01 Dec 2026 20:11:00 GMT",
+      "published_at": "2026-12-01T20:11:00+00:00",
+      "description": "Changes To UFC Fight Night: Adesanya vs Magomedov In Riyadh On December 5",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120126-hero-saudi-arabia-generic_GettyImages-2158737640.jpg?itok=8eq_RuCA",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Search results | UFC",
+      "link": "https://www.ufc.com/news/match-match-preview-ufc-bjj-14-tackett-vs-wojcik",
+      "guid": "https://www.ufc.com/news/match-match-preview-ufc-bjj-14-tackett-vs-wojcik",
+      "pubDate": "Tue, 01 Dec 2026 18:09:00 GMT",
+      "published_at": "2026-12-01T18:09:00+00:00",
+      "description": "Latest UFC news: Search results | UFC",
+      "image": "",
+      "category": "UFC BJJ",
+      "source": "UFC"
+    },
+    {
+      "title": "How To Watch Zuffa Boxing",
+      "link": "https://www.ufc.com/news/how-to-watch-and-stream-zuffa-boxing",
+      "guid": "https://www.ufc.com/news/how-to-watch-and-stream-zuffa-boxing",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 GMT",
+      "published_at": "2026-12-01T17:00:00+00:00",
+      "description": "See Where You Can Catch Zuffa Boxing Events From Your Country",
+      "image": "https://ufc.com/images/styles/card/s3/2026-01/zuffa-boxing-generic-hero.jpg?itok=JATvgFLj",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Fighters On The Rise | UFC Saudi Arabia",
+      "link": "https://www.ufc.com/news/fighters-on-the-rise-ufc-saudi-arabia-adesanya-vs-magomedov",
+      "guid": "https://www.ufc.com/news/fighters-on-the-rise-ufc-saudi-arabia-adesanya-vs-magomedov",
+      "pubDate": "Tue, 01 Dec 2026 16:33:00 GMT",
+      "published_at": "2026-12-01T16:33:00+00:00",
+      "description": "Shining A Spotlight On Three Names To Watch This Weekend As The Octagon Returns To Riyadh For UFC Fight Night: Adesanya vs Magomedov",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/091526-Akbar-Abdullaev-Reacts-HERO-GettyImages-2295493330.jpg.jpg?itok=fcUfR9Oz",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Search results | UFC",
       "link": "https://www.ufc.com/news/zuffa-boxing-14-official-fight-card",
@@ -15,94 +103,6 @@
       "description": "Latest UFC news: Search results | UFC",
       "image": "",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "Fight By Fight Preview | UFC Saudi Arabia",
-      "link": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
-      "guid": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
-      "pubDate": "Mon, 30 Nov 2026 18:38:00 GMT",
-      "published_at": "2026-11-30T18:38:00+00:00",
-      "description": "Diving Into The Lineup For December’s First Event In Riyadh, Saudi Arabia",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/113026-hero-israel-adesanya_GettyImages-2268854249.jpg?itok=RH5K3DXu",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Remembering Eddie Cha (1973-2026)",
-      "link": "https://www.ufc.com/news/remembering-eddie-cha-1973-2026",
-      "guid": "https://www.ufc.com/news/remembering-eddie-cha-1973-2026",
-      "pubDate": "Thu, 26 Nov 2026 01:55:00 GMT",
-      "published_at": "2026-11-26T01:55:00+00:00",
-      "description": "UFC is devastated to learn about the passing of Eddie Cha. Eddie served as a coach to numerous UFC fighters over the years, and was a friend to many of us within the organization.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/11252026-Eddie-Cha-Memorial-Graphic-Texted.jpg?itok=2kOCPTXz",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Joshua Van | Still Growing",
-      "link": "https://www.ufc.com/news/joshua-van-still-growing-ufc-336",
-      "guid": "https://www.ufc.com/news/joshua-van-still-growing-ufc-336",
-      "pubDate": "Tue, 24 Nov 2026 21:22:00 GMT",
-      "published_at": "2026-11-24T21:22:00+00:00",
-      "description": "Flyweight Champion Joshua Van Discusses Shifts Since Becoming Champion, Talking Trash, And Facing Manel Kape At UFC 336",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/112426-hero-joshua-van-toronto.jpg?itok=6DyTWkNm",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Carlos Prates | Right Where He Expected To Be",
-      "link": "https://www.ufc.com/news/carlos-prates-right-where-he-expected-to-be-ufc-336",
-      "guid": "https://www.ufc.com/news/carlos-prates-right-where-he-expected-to-be-ufc-336",
-      "pubDate": "Tue, 24 Nov 2026 19:54:00 GMT",
-      "published_at": "2026-11-24T19:54:00+00:00",
-      "description": "Fighting Nerds Standout Carlos Prates Talks Ascent To Interim Championship Fight In Toronto",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/112426-hero-carlos-prates-toronto.jpg?itok=UIK-YhnN",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "The 10 | An Exciting Doubleheader to Close Out 2026",
-      "link": "https://www.ufc.com/news/10-exciting-doubleheader-close-out-2026",
-      "guid": "https://www.ufc.com/news/10-exciting-doubleheader-close-out-2026",
-      "pubDate": "Tue, 24 Nov 2026 18:44:00 GMT",
-      "published_at": "2026-11-24T18:44:00+00:00",
-      "description": "Getting Hyped For The Most Intriguing Fights From This Year’s Final Two Events",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/112426-hero-charles-oliveira-diego-lopes_GettyImages-2305011451.jpg?itok=_qdUaT7E",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Exciting Welterweight Tilt Between (#5) Sean Brady And (#6) Gabriel Bonfim Headlines First Meta APEX Card Of 2027",
-      "link": "https://www.ufc.com/news/exciting-welterweight-tilt-between-5-sean-brady-and-6-gabriel-bonfim-headlines-first-meta-apex",
-      "guid": "https://www.ufc.com/news/exciting-welterweight-tilt-between-5-sean-brady-and-6-gabriel-bonfim-headlines-first-meta-apex",
-      "pubDate": "Tue, 24 Nov 2026 18:00:00 GMT",
-      "published_at": "2026-11-24T18:00:00+00:00",
-      "description": "UFC Fight Night: Brady vs Bonfim Tickets On Sale Friday, December 4",
-      "image": "https://ufc.com/images/styles/card/s3/2026-08/110726-ufc-fight-night-bonfim-vs-brady-TEMP-HERO.jpg?itok=J8YfFaFT",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC NAMES BORING MATTRESS OFFICIAL PARTNER OF UFC BJJ",
-      "link": "https://www.ufc.com/news/ufc-names-boring-mattress-official-partner-ufc-bjj",
-      "guid": "https://www.ufc.com/news/ufc-names-boring-mattress-official-partner-ufc-bjj",
-      "pubDate": "Tue, 24 Nov 2026 17:19:00 GMT",
-      "published_at": "2026-11-24T17:19:00+00:00",
-      "description": "New Boring Mattress Submission Of The Night Bonus Rewards The UFC BJJ Competitor Who Executes The Best Finish At Each Event",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/UFC-BJJ-general-generic-hero-GettyImages-2296992055.jpg?itok=vrXVfRfe",
-      "category": "UFC BJJ",
-      "source": "UFC"
-    },
-    {
-      "title": "Monthly Report | November 2026",
-      "link": "https://www.ufc.com/news/monthly-report-november-2026",
-      "guid": "https://www.ufc.com/news/monthly-report-november-2026",
-      "pubDate": "Mon, 23 Nov 2026 21:35:00 GMT",
-      "published_at": "2026-11-23T21:35:00+00:00",
-      "description": "Handing Out Imaginary Hardware For The Best Performances From The Previous Month Inside The Octagon",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/112326-hero-ciryl-gane-josh-hokit_GettyImages-2305177561.jpg?itok=yMAlneXo",
-      "category": "News",
       "source": "UFC"
     }
   ]
