@@ -3,18 +3,62 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-04T10:35:03.133924+00:00",
+  "last_build_date": "2026-12-04T20:39:59.267800+00:00",
   "item_count": 9,
   "items": [
     {
       "title": "Zuffa Boxing 14 Results + Scorecards",
       "link": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
       "guid": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
-      "pubDate": "Fri, 04 Dec 2026 13:30:00 GMT",
-      "published_at": "2026-12-04T13:30:00+00:00",
+      "pubDate": "Fri, 04 Dec 2026 18:45:00 GMT",
+      "published_at": "2026-12-04T18:45:00+00:00",
       "description": "Results, Highlights, Scorecards And More From Zuffa Boxing 14: McKenna vs Aleksejevs, Live From The Venue In Riyadh, Saudi Arabia On December 4, 2026",
       "image": "https://ufc.com/images/styles/card/s3/2026-11/120426-Zuffa-Boxing-14-McKenna-vs-Aleksejevs-EVENT-ART.jpg?itok=vkWJHR-6",
       "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Gabriel Santos | Powered By Positivity",
+      "link": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
+      "pubDate": "Fri, 04 Dec 2026 17:13:00 GMT",
+      "published_at": "2026-12-04T17:13:00+00:00",
+      "description": "After Bouncing Back From ACL Surgery, Brazilian Featherweight Gabriel Santos Is Ready To Pick Up Where He Left Off.",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-gabriel-santos-on-stage_GettyImages-2198122109.jpg?itok=_0Gh5QHM",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Roman Kopylov Is Stepping In To Steal The Show",
+      "link": "https://www.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
+      "pubDate": "Fri, 04 Dec 2026 16:58:00 GMT",
+      "published_at": "2026-12-04T16:58:00+00:00",
+      "description": "Shara Magomedov Out, Roman Kopylov In Against Israel Adesanya. The Russian Answered The Call, Now Plans On Springing A Short-Notice Shock At UFC Fight Night In Riyadh",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120426-hero-ufc-saudi-arabia-roman-kopylov-short-notice_GettyImages-2298455075.jpg?itok=ipF8-VEU",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Islam Dulatov | Second Time’s The Charm",
+      "link": "https://www.ufc.com/news/islam-dulatov-second-times-charm-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/islam-dulatov-second-times-charm-ufc-saudi-arabia",
+      "pubDate": "Fri, 04 Dec 2026 14:00:00 GMT",
+      "published_at": "2026-12-04T14:00:00+00:00",
+      "description": "After Being A Late Scratch Prior To His Return In July, Dangerous Welterweight Islam Dulatov Eager To Finally Make The Walk For A Second Time In Saudi Arabia",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-islam-dulatov-hand-raise_GettyImages-2226050966.jpg?itok=6wjTRl7I",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Abkar Abdullaev | New In Town, But Feeling Right At Home",
+      "link": "https://www.ufc.com/news/abkar-abdullaev-new-town-feeling-right-home-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/abkar-abdullaev-new-town-feeling-right-home-ufc-saudi-arabia",
+      "pubDate": "Fri, 04 Dec 2026 13:00:00 GMT",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "description": "Undefeated Debutant Abkar Abdullaev Discusses Clash With Mairon Santos, Comfort On Big Stage Ahead Of UFC Saudi Arabia",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-akbar-abdullaev-reaction-GRADIENT_GettyImages-2295498768.jpg?itok=p6Jrhubz",
+      "category": "UFC",
       "source": "UFC"
     },
     {
@@ -58,50 +102,6 @@
       "published_at": "2026-12-03T20:00:00+00:00",
       "description": "With The Work Done, Former Two-Time Champion Israel Adesanya Certain He Will Perform On Saturday Night In Riyadh",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/120226-israel-adesanya-backstage_GettyImages-2268706272.jpg?itok=9kzLidRD",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Magomed Tuchalov | ‘Tiger’ Wants To Earn His Stripes",
-      "link": "https://www.ufc.com/news/magomed-tuchalov-tiger-wants-to-earn-his-stripes-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/magomed-tuchalov-tiger-wants-to-earn-his-stripes-ufc-saudi-arabia",
-      "pubDate": "Thu, 03 Dec 2026 18:44:00 GMT",
-      "published_at": "2026-12-03T18:44:00+00:00",
-      "description": "Magomed Tuchalov Gets A Step Up In Opposition In Sophomore UFC Outing, Plans To Show He Belongs With Victory Over Ion Cutelaba At UFC Fight Night: Adesanya vs Kopylov in Riyadh",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-hero-ufc-riyadh-magomed-tuchalov-wins-debut_GettyImages-2286932969.jpg?itok=e7pa0rug",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Ryan Rozicki | Expect More Of The Same | Zuffa Boxing 14",
-      "link": "https://www.ufc.com/news/ryan-rozicki-expect-more-same-zuffa-boxing-14",
-      "guid": "https://www.ufc.com/news/ryan-rozicki-expect-more-same-zuffa-boxing-14",
-      "pubDate": "Thu, 03 Dec 2026 18:02:00 GMT",
-      "published_at": "2026-12-03T18:02:00+00:00",
-      "description": "“The Bruiser” Returns, Ready To Deliver His Unique Brand Of High-Intensity Boxing As He Looks To Bounce Back At Zuffa Boxing 14.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-ryan-rozicki-pre-fight_GettyImages-2291374458.jpg?itok=f6A0CmIS",
-      "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "Roman Kopylov To Face Israel Adesanya In UFC Saudi Arabia Main Event",
-      "link": "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event",
-      "guid": "https://www.ufc.com/news/roman-kopylov-to-face-israel-adesanya-ufc-saudi-arabia-main-event",
-      "pubDate": "Thu, 03 Dec 2026 17:15:00 GMT",
-      "published_at": "2026-12-03T17:15:00+00:00",
-      "description": "Russian Contender Steps Into Saturday's Headliner On Three Days' Notice, Riding A Two-Fight Winning Streak In 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/100326-Roman-Kopylov-GettyImages-2298454884.jpg.jpg?itok=v0U53ikI",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Updates To UFC Saudi Arabia",
-      "link": "https://www.ufc.com/news/updates-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/updates-ufc-saudi-arabia",
-      "pubDate": "Thu, 03 Dec 2026 16:00:00 GMT",
-      "published_at": "2026-12-03T16:00:00+00:00",
-      "description": "Changes To UFC Fight Night: Adesanya vs Kopylov In Riyadh On December 5",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120126-hero-saudi-arabia-generic_GettyImages-2158737640.jpg?itok=8eq_RuCA",
       "category": "UFC",
       "source": "UFC"
     }
