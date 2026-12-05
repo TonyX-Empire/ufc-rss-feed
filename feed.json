@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-05T02:51:01.143259+00:00",
+  "last_build_date": "2026-12-05T11:43:59.715917+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Main Card Results | UFC Saudi Arabia",
+      "link": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "guid": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
+      "published_at": "2026-12-05T18:00:00+00:00",
+      "description": "Live Results, Highlights, Post-Fight Interviews With The Main Card Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5",
+      "image": "https://ufc.com/images/styles/card/s3/image/2026-12/120526-ufc-fight-night-adesanya-vs-kopylov-EVENT-ART.jpg?itok=MsuTnhBn",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Prelim Results | UFC Saudi Arabia",
+      "link": "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "guid": "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "pubDate": "Sat, 05 Dec 2026 15:00:00 GMT",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "description": "Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/020126-General-View-Octagon-The-Venue-GettyImages-2197071805.jpg?itok=hjuAWAey",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing 14 Results + Scorecards",
       "link": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
@@ -81,28 +103,6 @@
       "description": "Live Results, Match Recaps And Interviews With The Winners From UFC BJJ 14: Tackett vs Wojcik At Meta APEX In Las Vegas, Nevada On December 3, 2026",
       "image": "https://ufc.com/images/styles/card/s3/2026-11/120326-ufc-bjj-14-tackett-vs-wojcik-EVENT-ART.jpg?itok=dAI0g8ML",
       "category": "UFC BJJ",
-      "source": "UFC"
-    },
-    {
-      "title": "Luke Riley Has His Sights Set On The Top 15",
-      "link": "https://www.ufc.com/news/luke-riley-has-his-sights-set-top-15-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/luke-riley-has-his-sights-set-top-15-ufc-saudi-arabia",
-      "pubDate": "Thu, 03 Dec 2026 21:35:00 GMT",
-      "published_at": "2026-12-03T21:35:00+00:00",
-      "description": "With Three Wins From Three UFC Bouts, English Featherweight Luke Riley Plans On Finishing 2026 On A High.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120226-luke-riley-reaction_GettyImages-2285691789.jpg?itok=INzjCl9s",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Israel Adesanya Confident In His Preparations",
-      "link": "https://www.ufc.com/news/israel-adesanya-confident-his-preparations-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/israel-adesanya-confident-his-preparations-ufc-saudi-arabia",
-      "pubDate": "Thu, 03 Dec 2026 20:00:00 GMT",
-      "published_at": "2026-12-03T20:00:00+00:00",
-      "description": "With The Work Done, Former Two-Time Champion Israel Adesanya Certain He Will Perform On Saturday Night In Riyadh",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120226-israel-adesanya-backstage_GettyImages-2268706272.jpg?itok=9kzLidRD",
-      "category": "UFC",
       "source": "UFC"
     }
   ]

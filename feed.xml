@@ -5,8 +5,28 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:51:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:43:59 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Main Card Results | UFC Saudi Arabia</title>
+      <link>https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov</guid>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 GMT</pubDate>
+      <category>UFC</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/image/2026-12/120526-ufc-fight-night-adesanya-vs-kopylov-EVENT-ART.jpg?itok=MsuTnhBn" alt="Main Card Results | UFC Saudi Arabia" /></p>
+<p>Live Results, Highlights, Post-Fight Interviews With The Main Card Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5</p>
+<p>Category: UFC</p>]]></description>
+    </item>
+    <item>
+      <title>Prelim Results | UFC Saudi Arabia</title>
+      <link>https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+      <category>UFC</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/020126-General-View-Octagon-The-Venue-GettyImages-2197071805.jpg?itok=hjuAWAey" alt="Prelim Results | UFC Saudi Arabia" /></p>
+<p>Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5</p>
+<p>Category: UFC</p>]]></description>
+    </item>
     <item>
       <title>Zuffa Boxing 14 Results + Scorecards</title>
       <link>https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs</link>
@@ -76,26 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-11/120326-ufc-bjj-14-tackett-vs-wojcik-EVENT-ART.jpg?itok=dAI0g8ML" alt="UFC BJJ 14: Tackett vs Wojcik Results" /></p>
 <p>Live Results, Match Recaps And Interviews With The Winners From UFC BJJ 14: Tackett vs Wojcik At Meta APEX In Las Vegas, Nevada On December 3, 2026</p>
 <p>Category: UFC BJJ</p>]]></description>
-    </item>
-    <item>
-      <title>Luke Riley Has His Sights Set On The Top 15</title>
-      <link>https://www.ufc.com/news/luke-riley-has-his-sights-set-top-15-ufc-saudi-arabia</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/luke-riley-has-his-sights-set-top-15-ufc-saudi-arabia</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/120226-luke-riley-reaction_GettyImages-2285691789.jpg?itok=INzjCl9s" alt="Luke Riley Has His Sights Set On The Top 15" /></p>
-<p>With Three Wins From Three UFC Bouts, English Featherweight Luke Riley Plans On Finishing 2026 On A High.</p>
-<p>Category: UFC</p>]]></description>
-    </item>
-    <item>
-      <title>Israel Adesanya Confident In His Preparations</title>
-      <link>https://www.ufc.com/news/israel-adesanya-confident-his-preparations-ufc-saudi-arabia</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/israel-adesanya-confident-his-preparations-ufc-saudi-arabia</guid>
-      <pubDate>Thu, 03 Dec 2026 20:00:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/120226-israel-adesanya-backstage_GettyImages-2268706272.jpg?itok=9kzLidRD" alt="Israel Adesanya Confident In His Preparations" /></p>
-<p>With The Work Done, Former Two-Time Champion Israel Adesanya Certain He Will Perform On Saturday Night In Riyadh</p>
-<p>Category: UFC</p>]]></description>
     </item>
   </channel>
 </rss>
