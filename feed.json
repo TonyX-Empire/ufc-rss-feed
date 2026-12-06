@@ -3,9 +3,20 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-05T20:18:06.365742+00:00",
+  "last_build_date": "2026-12-06T02:13:25.510220+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Bonus Coverage | UFC Saudi Arabia",
+      "link": "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia",
+      "guid": "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia",
+      "pubDate": "Sat, 05 Dec 2026 21:30:00 GMT",
+      "published_at": "2026-12-05T21:30:00+00:00",
+      "description": "The Performances Awarded An Extra Bonus At UFC Fight Night: Adesanya vs Magomedov On December 5, 2026 In Riyadh",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120526-ufc-saudi-arabia-performance-of-the-night-winners.jpg?itok=1WMXSkxp",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Main Card Results | UFC Saudi Arabia",
       "link": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
@@ -24,7 +35,7 @@
       "pubDate": "Sat, 05 Dec 2026 15:00:00 GMT",
       "published_at": "2026-12-05T15:00:00+00:00",
       "description": "Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/020126-General-View-Octagon-The-Venue-GettyImages-2197071805.jpg?itok=hjuAWAey",
+      "image": "https://ufc.com/images/styles/card/s3/image/2026-12/120526-ufc-saudi-arabia-prelims-hero_GettyImages-2308423105.jpg?itok=7g3BD9u7",
       "category": "UFC",
       "source": "UFC"
     },
@@ -92,17 +103,6 @@
       "description": "The Official Weights Of The Athletes Competing At UFC Fight Night: Adesanya vs Kopylov On December 5, 2026 In Riyadh",
       "image": "https://ufc.com/images/styles/card/s3/2023-09/GettyImages-1440840038_resized.jpg?itok=Oqge3ZOZ",
       "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC BJJ 14: Tackett vs Wojcik Results",
-      "link": "https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-results",
-      "guid": "https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-results",
-      "pubDate": "Fri, 04 Dec 2026 01:00:00 GMT",
-      "published_at": "2026-12-04T01:00:00+00:00",
-      "description": "Live Results, Match Recaps And Interviews With The Winners From UFC BJJ 14: Tackett vs Wojcik At Meta APEX In Las Vegas, Nevada On December 3, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/120326-ufc-bjj-14-tackett-vs-wojcik-EVENT-ART.jpg?itok=dAI0g8ML",
-      "category": "UFC BJJ",
       "source": "UFC"
     }
   ]

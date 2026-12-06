@@ -5,8 +5,18 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:18:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:13:25 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bonus Coverage | UFC Saudi Arabia</title>
+      <link>https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia</guid>
+      <pubDate>Sat, 05 Dec 2026 21:30:00 GMT</pubDate>
+      <category>UFC</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/120526-ufc-saudi-arabia-performance-of-the-night-winners.jpg?itok=1WMXSkxp" alt="Bonus Coverage | UFC Saudi Arabia" /></p>
+<p>The Performances Awarded An Extra Bonus At UFC Fight Night: Adesanya vs Magomedov On December 5, 2026 In Riyadh</p>
+<p>Category: UFC</p>]]></description>
+    </item>
     <item>
       <title>Main Card Results | UFC Saudi Arabia</title>
       <link>https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov</link>
@@ -23,7 +33,7 @@
       <guid isPermaLink="true">https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov</guid>
       <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
       <category>UFC</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/020126-General-View-Octagon-The-Venue-GettyImages-2197071805.jpg?itok=hjuAWAey" alt="Prelim Results | UFC Saudi Arabia" /></p>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/image/2026-12/120526-ufc-saudi-arabia-prelims-hero_GettyImages-2308423105.jpg?itok=7g3BD9u7" alt="Prelim Results | UFC Saudi Arabia" /></p>
 <p>Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5</p>
 <p>Category: UFC</p>]]></description>
     </item>
@@ -86,16 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2023-09/GettyImages-1440840038_resized.jpg?itok=Oqge3ZOZ" alt="Official Weigh-In Results | UFC Saudi Arabia" /></p>
 <p>The Official Weights Of The Athletes Competing At UFC Fight Night: Adesanya vs Kopylov On December 5, 2026 In Riyadh</p>
 <p>Category: UFC</p>]]></description>
-    </item>
-    <item>
-      <title>UFC BJJ 14: Tackett vs Wojcik Results</title>
-      <link>https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-results</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/ufc-bjj-14-tackett-vs-wojcik-results</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:00 GMT</pubDate>
-      <category>UFC BJJ</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-11/120326-ufc-bjj-14-tackett-vs-wojcik-EVENT-ART.jpg?itok=dAI0g8ML" alt="UFC BJJ 14: Tackett vs Wojcik Results" /></p>
-<p>Live Results, Match Recaps And Interviews With The Winners From UFC BJJ 14: Tackett vs Wojcik At Meta APEX In Las Vegas, Nevada On December 3, 2026</p>
-<p>Category: UFC BJJ</p>]]></description>
     </item>
   </channel>
 </rss>
