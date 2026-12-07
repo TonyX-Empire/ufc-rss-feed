@@ -5,8 +5,18 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:19:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:24:37 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Scorecard | UFC Fight Night: Adesanya vs Kopylov</title>
+      <link>https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia</guid>
+      <pubDate>Sun, 06 Dec 2026 20:41:00 GMT</pubDate>
+      <category>UFC Fight Night</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/120626-hero-ufc-fight-night-saudi-arabia-the-scorecard-roman-kopylov_GettyImages-2308449588.jpg?itok=QhDeuQHZ" alt="The Scorecard | UFC Fight Night: Adesanya vs Kopylov" /></p>
+<p>Highlighting The Biggest Winners From UFC Fight Night: Adesanya vs Kopylov in Riyadh, Saudi Arabia on December 5, 2026</p>
+<p>Category: UFC Fight Night</p>]]></description>
+    </item>
     <item>
       <title>Bonus Coverage | UFC Saudi Arabia</title>
       <link>https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia</link>
@@ -85,16 +95,6 @@
       <category>UFC</category>
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/120326-akbar-abdullaev-reaction-GRADIENT_GettyImages-2295498768.jpg?itok=p6Jrhubz" alt="Abkar Abdullaev | New In Town, But Feeling Right At Home" /></p>
 <p>Undefeated Debutant Abkar Abdullaev Discusses Clash With Mairon Santos, Comfort On Big Stage Ahead Of UFC Saudi Arabia</p>
-<p>Category: UFC</p>]]></description>
-    </item>
-    <item>
-      <title>Official Weigh-In Results | UFC Saudi Arabia</title>
-      <link>https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/official-weigh-in-results-ufc-saudi-arabia-adesanya-kopylov</guid>
-      <pubDate>Fri, 04 Dec 2026 04:45:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2023-09/GettyImages-1440840038_resized.jpg?itok=Oqge3ZOZ" alt="Official Weigh-In Results | UFC Saudi Arabia" /></p>
-<p>The Official Weights Of The Athletes Competing At UFC Fight Night: Adesanya vs Kopylov On December 5, 2026 In Riyadh</p>
 <p>Category: UFC</p>]]></description>
     </item>
   </channel>
