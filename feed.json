@@ -3,9 +3,53 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-08T04:11:53.678155+00:00",
+  "last_build_date": "2026-12-08T18:03:41.585551+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Fury vs Joshua Official Fight Card",
+      "link": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
+      "guid": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
+      "pubDate": "Tue, 08 Dec 2026 19:00:00 GMT",
+      "published_at": "2026-12-08T19:00:00+00:00",
+      "description": "British Heavyweight Superstars Collide December 11 In A Legacy-Defining Moment From Cardiff, Wales",
+      "image": "https://ufc.com/images/styles/card/s3/image/2026-11/GettyImages-2297928590.jpg?itok=zlUrEv0n",
+      "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "How To Watch Fury vs Joshua",
+      "link": "https://www.ufc.com/news/how-to-watch-fury-vs-joshua",
+      "guid": "https://www.ufc.com/news/how-to-watch-fury-vs-joshua",
+      "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "description": "Find Start Times, Fight Card And Streaming Information For Fury vs Joshua, Live From Principality Stadium In Wales, United Kingdom On Friday, December 11",
+      "image": "https://ufc.com/images/styles/card/s3/2026-11/fury-joshua-EVENT-ART.jpg?itok=8m0J5uSq",
+      "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "Coach Conversation | UFC 335: Charles Oliveira vs Diego Lopes",
+      "link": "https://www.ufc.com/news/coach-conversation-ufc-335-charles-oliveira-vs-diego-lopes",
+      "guid": "https://www.ufc.com/news/coach-conversation-ufc-335-charles-oliveira-vs-diego-lopes",
+      "pubDate": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "description": "New England Cartel Head Man Tyson Chartier Drops In To Break Down Saturday’s BMF Title Fight",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120726-hero-charles-oliveira_GettyImages-2265360527.jpg?itok=F93lkFtR",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Fighters On The Rise | UFC 335: Oliveira vs Lopes",
+      "link": "https://www.ufc.com/news/fighters-on-the-rise-ufc-335-oliveira-vs-lopes-ewing-pinas-dyer",
+      "guid": "https://www.ufc.com/news/fighters-on-the-rise-ufc-335-oliveira-vs-lopes-ewing-pinas-dyer",
+      "pubDate": "Tue, 08 Dec 2026 14:00:00 GMT",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "description": "Highlighting One Final Trio Of Emerging Talents For You To Pay Close Attention To This Weekend",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120726-hero-damian-pinas_GettyImages-2298448966.jpg?itok=YmwXiula",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Gear Up for UFC 337 At UFC Store with the All-New Vice Vibes Collection",
       "link": "https://www.ufc.com/news/gear-ufc-337-ufc-store-all-new-vice-vibes-collection",
@@ -13,7 +57,7 @@
       "pubDate": "Mon, 07 Dec 2026 22:28:00 GMT",
       "published_at": "2026-12-07T22:28:00+00:00",
       "description": "Bring the Florida Energy Home Ahead of UFC’s Return to Orlando",
-      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/120726-hero-svga-post.jpg?itok=FqbVdDCl",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120726-hero-svga-post.jpg?itok=FqbVdDCl",
       "category": "UFC",
       "source": "UFC"
     },
@@ -58,50 +102,6 @@
       "published_at": "2026-12-05T21:30:00+00:00",
       "description": "The Performances Awarded An Extra Bonus At UFC Fight Night: Adesanya vs Magomedov On December 5, 2026 In Riyadh",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/120526-ufc-saudi-arabia-performance-of-the-night-winners.jpg?itok=1WMXSkxp",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Main Card Results | UFC Saudi Arabia",
-      "link": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
-      "guid": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
-      "pubDate": "Sat, 05 Dec 2026 18:00:00 GMT",
-      "published_at": "2026-12-05T18:00:00+00:00",
-      "description": "Live Results, Highlights, Post-Fight Interviews With The Main Card Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5",
-      "image": "https://ufc.com/images/styles/card/s3/image/2026-12/120526-ufc-fight-night-adesanya-vs-kopylov-EVENT-ART.jpg?itok=MsuTnhBn",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Prelim Results | UFC Saudi Arabia",
-      "link": "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
-      "guid": "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00 GMT",
-      "published_at": "2026-12-05T15:00:00+00:00",
-      "description": "Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5",
-      "image": "https://ufc.com/images/styles/card/s3/image/2026-12/120526-ufc-saudi-arabia-prelims-hero_GettyImages-2308423105.jpg?itok=7g3BD9u7",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Zuffa Boxing 14 Results + Scorecards",
-      "link": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
-      "guid": "https://www.ufc.com/news/zuffa-boxing-14-results-scorecards-mckenna-vs-aleksejevs",
-      "pubDate": "Fri, 04 Dec 2026 20:45:00 GMT",
-      "published_at": "2026-12-04T20:45:00+00:00",
-      "description": "Results, Highlights, Scorecards And More From Zuffa Boxing 14: McKenna vs Aleksejevs, Live From The Venue In Riyadh, Saudi Arabia On December 4, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/120426-Zuffa-Boxing-14-McKenna-vs-Aleksejevs-EVENT-ART.jpg?itok=vkWJHR-6",
-      "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "Gabriel Santos | Powered By Positivity",
-      "link": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/gabriel-santos-powered-positivity-ufc-saudi-arabia",
-      "pubDate": "Fri, 04 Dec 2026 17:13:00 GMT",
-      "published_at": "2026-12-04T17:13:00+00:00",
-      "description": "After Bouncing Back From ACL Surgery, Brazilian Featherweight Gabriel Santos Is Ready To Pick Up Where He Left Off.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-gabriel-santos-on-stage_GettyImages-2198122109.jpg?itok=_0Gh5QHM",
       "category": "UFC",
       "source": "UFC"
     }
