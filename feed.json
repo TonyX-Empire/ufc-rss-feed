@@ -3,11 +3,44 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-07T13:02:55.371752+00:00",
+  "last_build_date": "2026-12-08T04:11:53.678155+00:00",
   "item_count": 9,
   "items": [
     {
-      "title": "The Scorecard | UFC Fight Night: Adesanya vs Kopylov",
+      "title": "Gear Up for UFC 337 At UFC Store with the All-New Vice Vibes Collection",
+      "link": "https://www.ufc.com/news/gear-ufc-337-ufc-store-all-new-vice-vibes-collection",
+      "guid": "https://www.ufc.com/news/gear-ufc-337-ufc-store-all-new-vice-vibes-collection",
+      "pubDate": "Mon, 07 Dec 2026 22:28:00 GMT",
+      "published_at": "2026-12-07T22:28:00+00:00",
+      "description": "Bring the Florida Energy Home Ahead of UFC’s Return to Orlando",
+      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/120726-hero-svga-post.jpg?itok=FqbVdDCl",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "How To Watch And Stream UFC 335: Oliveira vs Lopes",
+      "link": "https://www.ufc.com/news/how-watch-and-stream-ufc",
+      "guid": "https://www.ufc.com/news/how-watch-and-stream-ufc",
+      "pubDate": "Mon, 07 Dec 2026 18:59:00 GMT",
+      "published_at": "2026-12-07T18:59:00+00:00",
+      "description": "Find Start Times And Fight Card Info For UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena in Las Vegas On December 12",
+      "image": "https://ufc.com/images/styles/card/s3/2026-11/121226-ufc-335-oliveira-vs-lopes-EVENT-ART.jpg?itok=KNruJYi1",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Fight By Fight Preview | UFC 335: Oliveira vs Lopes",
+      "link": "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes",
+      "guid": "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes",
+      "pubDate": "Mon, 07 Dec 2026 18:53:00 GMT",
+      "published_at": "2026-12-07T18:53:00+00:00",
+      "description": "Detailing All The Action Set To Hit T-Mobile Arena On Saturday As UFC Wraps Up Another Year Of Action Inside The Octagon",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120726-hero-diego-lopes_GettyImages-2281618062.jpg?itok=qHz1oF_O",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "The Scorecard | UFC Saudi Arabia",
       "link": "https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia",
       "guid": "https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia",
       "pubDate": "Sun, 06 Dec 2026 20:41:00 GMT",
@@ -69,39 +102,6 @@
       "published_at": "2026-12-04T17:13:00+00:00",
       "description": "After Bouncing Back From ACL Surgery, Brazilian Featherweight Gabriel Santos Is Ready To Pick Up Where He Left Off.",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-gabriel-santos-on-stage_GettyImages-2198122109.jpg?itok=_0Gh5QHM",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Roman Kopylov Is Stepping In To Steal The Show",
-      "link": "https://www.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/roman-kopylov-stepping-in-to-steal-the-show-ufc-saudi-arabia",
-      "pubDate": "Fri, 04 Dec 2026 16:58:00 GMT",
-      "published_at": "2026-12-04T16:58:00+00:00",
-      "description": "Shara Magomedov Out, Roman Kopylov In Against Israel Adesanya. The Russian Answered The Call, Now Plans On Springing A Short-Notice Shock At UFC Fight Night In Riyadh",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120426-hero-ufc-saudi-arabia-roman-kopylov-short-notice_GettyImages-2298455075.jpg?itok=ipF8-VEU",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Islam Dulatov | Second Time’s The Charm",
-      "link": "https://www.ufc.com/news/islam-dulatov-second-times-charm-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/islam-dulatov-second-times-charm-ufc-saudi-arabia",
-      "pubDate": "Fri, 04 Dec 2026 14:00:00 GMT",
-      "published_at": "2026-12-04T14:00:00+00:00",
-      "description": "After Being A Late Scratch Prior To His Return In July, Dangerous Welterweight Islam Dulatov Eager To Finally Make The Walk For A Second Time In Saudi Arabia",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-islam-dulatov-hand-raise_GettyImages-2226050966.jpg?itok=6wjTRl7I",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Abkar Abdullaev | New In Town, But Feeling Right At Home",
-      "link": "https://www.ufc.com/news/abkar-abdullaev-new-town-feeling-right-home-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/abkar-abdullaev-new-town-feeling-right-home-ufc-saudi-arabia",
-      "pubDate": "Fri, 04 Dec 2026 13:00:00 GMT",
-      "published_at": "2026-12-04T13:00:00+00:00",
-      "description": "Undefeated Debutant Abkar Abdullaev Discusses Clash With Mairon Santos, Comfort On Big Stage Ahead Of UFC Saudi Arabia",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120326-akbar-abdullaev-reaction-GRADIENT_GettyImages-2295498768.jpg?itok=p6Jrhubz",
       "category": "UFC",
       "source": "UFC"
     }
