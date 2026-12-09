@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-08T18:03:41.585551+00:00",
+  "last_build_date": "2026-12-09T05:30:06.260690+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Sergei Pavlovich Aims To Keep Train Moving On Title Track",
+      "link": "https://www.ufc.com/news/sergei-pavlovich-aims-to-keep-train-moving-on-title-track-ufc-335",
+      "guid": "https://www.ufc.com/news/sergei-pavlovich-aims-to-keep-train-moving-on-title-track-ufc-335",
+      "pubDate": "Tue, 08 Dec 2026 22:48:00 GMT",
+      "published_at": "2026-12-08T22:48:00+00:00",
+      "description": "Russian Heavyweight Sergei Pavlovich Talks Recent First-Round Win, Lessons Learned Ahead Of Critical Matchup With Alex Pereira",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/120826-hero-sergei-pavlovich_GettyImages-2278910153.jpg?itok=exalLOHc",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Quentin Pasley | Debut To Watch",
+      "link": "https://www.ufc.com/news/quentin-pasley-debut-to-watch-ufc-335",
+      "guid": "https://www.ufc.com/news/quentin-pasley-debut-to-watch-ufc-335",
+      "pubDate": "Tue, 08 Dec 2026 20:00:00 GMT",
+      "published_at": "2026-12-08T20:00:00+00:00",
+      "description": "Dana White’s Contender Series Grad Makes UFC Debut This Saturday Against Junior Tafa At UFC 335: Oliveira vs Lopes",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/090826-quentin-pasley-pre-fight-HEROGettyImages-2294234002.jpg?itok=T6JTuziU",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Fury vs Joshua Official Fight Card",
       "link": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
@@ -80,28 +102,6 @@
       "published_at": "2026-12-07T18:53:00+00:00",
       "description": "Detailing All The Action Set To Hit T-Mobile Arena On Saturday As UFC Wraps Up Another Year Of Action Inside The Octagon",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/120726-hero-diego-lopes_GettyImages-2281618062.jpg?itok=qHz1oF_O",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "The Scorecard | UFC Saudi Arabia",
-      "link": "https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia",
-      "guid": "https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia",
-      "pubDate": "Sun, 06 Dec 2026 20:41:00 GMT",
-      "published_at": "2026-12-06T20:41:00+00:00",
-      "description": "Highlighting The Biggest Winners From UFC Fight Night: Adesanya vs Kopylov in Riyadh, Saudi Arabia on December 5, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120626-hero-ufc-fight-night-saudi-arabia-the-scorecard-roman-kopylov_GettyImages-2308449588.jpg?itok=QhDeuQHZ",
-      "category": "UFC Fight Night",
-      "source": "UFC"
-    },
-    {
-      "title": "Bonus Coverage | UFC Saudi Arabia",
-      "link": "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia",
-      "guid": "https://www.ufc.com/news/bonus-coverage-ufc-saudi-arabia",
-      "pubDate": "Sat, 05 Dec 2026 21:30:00 GMT",
-      "published_at": "2026-12-05T21:30:00+00:00",
-      "description": "The Performances Awarded An Extra Bonus At UFC Fight Night: Adesanya vs Magomedov On December 5, 2026 In Riyadh",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120526-ufc-saudi-arabia-performance-of-the-night-winners.jpg?itok=1WMXSkxp",
       "category": "UFC",
       "source": "UFC"
     }
