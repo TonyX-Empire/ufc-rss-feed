@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-13T05:54:18.042157+00:00",
+  "last_build_date": "2026-12-13T21:17:18.649200+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA",
+      "link": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
+      "guid": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
+      "pubDate": "Tue, 15 Dec 2026 17:00:00 GMT",
+      "published_at": "2026-12-15T17:00:00+00:00",
+      "description": "'Martial War' Volume 1 Is Now Available For Pre-Order On Amazon",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-martial-war-story-HERO.jpg?itok=wvzlN6h1",
+      "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "The Bigger Picture | UFC 335: Oliveira vs Lopes",
+      "link": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
+      "guid": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
+      "pubDate": "Sun, 13 Dec 2026 18:33:00 GMT",
+      "published_at": "2026-12-13T18:33:00+00:00",
+      "description": "A Unique Idea For The BMF Title, Thoughts On The Heavyweight Championship Picture Highlight The Final Edition Of The Bigger Picture For 2026",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/121226-Alex-Pereira--Reacts-GettyImages-2309602801.jpg?itok=xp7rFef2",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
       "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
@@ -18,17 +40,6 @@
       "source": "UFC"
     },
     {
-      "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
-      "published_at": "2026-12-13T05:00:00+00:00",
-      "description": "See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
       "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
       "link": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
       "guid": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
@@ -36,6 +47,17 @@
       "published_at": "2026-12-13T05:00:00+00:00",
       "description": "ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
+      "published_at": "2026-12-13T05:00:00+00:00",
+      "description": "See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2",
       "category": "UFC",
       "source": "UFC"
     },
@@ -80,28 +102,6 @@
       "published_at": "2026-12-12T01:59:00+00:00",
       "description": "Charles ‘Do Bronxs’ Oliveira Discusses Headlining Clash With Diego Lopes At UFC 335, Lightweight Title Aspirations For 2027 Ahead Of Final UFC Fight Of 2026",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-hero-ufc-335-charles-oliveira_GettyImages-2265359804.jpg?itok=udHihtGT",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Final Results & Scorecards | Fury vs Joshua",
-      "link": "https://www.ufc.com/news/live-results-scorecards-fury-vs-joshua",
-      "guid": "https://www.ufc.com/news/live-results-scorecards-fury-vs-joshua",
-      "pubDate": "Sat, 12 Dec 2026 01:59:00 GMT",
-      "published_at": "2026-12-12T01:59:00+00:00",
-      "description": "Results, Scorecards, Highlights, And More From Fury vs Joshua, From Principality Stadium In Cardiff, Wales On Friday, December 11. Live Only On Netflix.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309444341.jpg?itok=f5SHpxvM",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Diego Lopes Is Inspired To Deliver",
-      "link": "https://www.ufc.com/news/diego-lopes-is-inspired-to-deliver-ufc-335",
-      "guid": "https://www.ufc.com/news/diego-lopes-is-inspired-to-deliver-ufc-335",
-      "pubDate": "Sat, 12 Dec 2026 01:58:00 GMT",
-      "published_at": "2026-12-12T01:58:00+00:00",
-      "description": "All-Action Brazilian Has A Shot At BMF Championship Glory At UFC 335, And Is Super-Motivated To Succeed At T-Mobile Arena",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-hero-diego-lopes_GettyImages-2305011475.jpg?itok=L_LEFGl3",
       "category": "UFC",
       "source": "UFC"
     }
