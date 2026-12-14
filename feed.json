@@ -3,7 +3,7 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-13T21:17:18.649200+00:00",
+  "last_build_date": "2026-12-14T13:47:37.922610+00:00",
   "item_count": 9,
   "items": [
     {
@@ -40,17 +40,6 @@
       "source": "UFC"
     },
     {
-      "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
-      "link": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-      "guid": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
-      "published_at": "2026-12-13T05:00:00+00:00",
-      "description": "ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
       "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
       "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
       "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
@@ -58,6 +47,17 @@
       "published_at": "2026-12-13T05:00:00+00:00",
       "description": "See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
+      "link": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
+      "guid": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
+      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
+      "published_at": "2026-12-13T05:00:00+00:00",
+      "description": "ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868",
       "category": "UFC",
       "source": "UFC"
     },
