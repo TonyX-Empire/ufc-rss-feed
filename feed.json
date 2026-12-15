@@ -3,7 +3,7 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-14T13:47:37.922610+00:00",
+  "last_build_date": "2026-12-15T11:56:47.860142+00:00",
   "item_count": 9,
   "items": [
     {
@@ -15,6 +15,28 @@
       "description": "'Martial War' Volume 1 Is Now Available For Pre-Order On Amazon",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-martial-war-story-HERO.jpg?itok=wvzlN6h1",
       "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "UFC AND ZUFFA BOXING TO STAGE FIRST EVENTS IN KAZAKHSTAN UNDER NEW MULTI-YEAR PARTNERSHIP",
+      "link": "https://www.ufc.com/news/ufc-and-zuffa-boxing-stage-first-events-kazakhstan-under-new-multi-year-partnership",
+      "guid": "https://www.ufc.com/news/ufc-and-zuffa-boxing-stage-first-events-kazakhstan-under-new-multi-year-partnership",
+      "pubDate": "Mon, 14 Dec 2026 20:08:00 GMT",
+      "published_at": "2026-12-14T20:08:00+00:00",
+      "description": "A New Chapter In Kazakhstan’s Combat Sports Story Begins Next Year, As UFC And Zuffa Boxing Take Center Stage In Almaty",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/RYIHeader_1920x1080_0.jpg?itok=TWdJYgcC",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Dana White On UFC 335, Thoughts On 2026, Zuffa Boxing’s First Year + More",
+      "link": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
+      "guid": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
+      "pubDate": "Mon, 14 Dec 2026 16:55:00 GMT",
+      "published_at": "2026-12-14T16:55:00+00:00",
+      "description": "Dana White Fielded Questions From The Media At The UFC 335 Post-Fight Press Conference In Las Vegas",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309601918.jpg?itok=JEECDpvK",
+      "category": "Boxing",
       "source": "UFC"
     },
     {
@@ -80,28 +102,6 @@
       "published_at": "2026-12-13T02:00:00+00:00",
       "description": "Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/121226-Ethyn-Ewing-Punch-GettyImages-2309587128.jpg?itok=K-UQR0KJ",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC TONIGHT: Fight By Fight Preview | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/ufc-tonight-fight-fight-preview-ufc-335-oliveira-vs-lopes",
-      "guid": "https://www.ufc.com/news/ufc-tonight-fight-fight-preview-ufc-335-oliveira-vs-lopes",
-      "pubDate": "Sat, 12 Dec 2026 20:00:00 GMT",
-      "published_at": "2026-12-12T20:00:00+00:00",
-      "description": "Detailing All The Action Set To Hit T-Mobile Arena On Saturday As UFC Wraps Up Another Year Of Action Inside The Octagon",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/120726-hero-diego-lopes_GettyImages-2281618062.jpg?itok=qHz1oF_O",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Charles Oliveira Eyes BMF Title Defense, Opportunity For Lightweight Gold",
-      "link": "https://www.ufc.com/news/charles-oliveira-eyes-bmf-title-defense-and-opportunity-lightweight-gold-ufc-335",
-      "guid": "https://www.ufc.com/news/charles-oliveira-eyes-bmf-title-defense-and-opportunity-lightweight-gold-ufc-335",
-      "pubDate": "Sat, 12 Dec 2026 01:59:00 GMT",
-      "published_at": "2026-12-12T01:59:00+00:00",
-      "description": "Charles ‘Do Bronxs’ Oliveira Discusses Headlining Clash With Diego Lopes At UFC 335, Lightweight Title Aspirations For 2027 Ahead Of Final UFC Fight Of 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-hero-ufc-335-charles-oliveira_GettyImages-2265359804.jpg?itok=udHihtGT",
       "category": "UFC",
       "source": "UFC"
     }
