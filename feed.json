@@ -3,7 +3,7 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-15T11:56:47.860142+00:00",
+  "last_build_date": "2026-12-16T05:51:18.062103+00:00",
   "item_count": 9,
   "items": [
     {
@@ -15,6 +15,17 @@
       "description": "'Martial War' Volume 1 Is Now Available For Pre-Order On Amazon",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-martial-war-story-HERO.jpg?itok=wvzlN6h1",
       "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "UFC And U.S. Army Announce Official Marketing Partnership",
+      "link": "https://www.ufc.com/news/ufc-and-us-army-announce-official-marketing-partnership",
+      "guid": "https://www.ufc.com/news/ufc-and-us-army-announce-official-marketing-partnership",
+      "pubDate": "Tue, 15 Dec 2026 13:00:00 GMT",
+      "published_at": "2026-12-15T13:00:00+00:00",
+      "description": "Collaboration Connects UFC Fans With Army Stories Of Discipline, Skill And Service",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/060626-general-octagon-GettyImages-2280245979.jpg?itok=g6tjdeyF",
+      "category": "UFC",
       "source": "UFC"
     },
     {
@@ -62,17 +73,6 @@
       "source": "UFC"
     },
     {
-      "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
-      "published_at": "2026-12-13T05:00:00+00:00",
-      "description": "See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
       "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
       "link": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
       "guid": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
@@ -80,6 +80,17 @@
       "published_at": "2026-12-13T05:00:00+00:00",
       "description": "ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
+      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
+      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
+      "published_at": "2026-12-13T05:00:00+00:00",
+      "description": "See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2",
       "category": "UFC",
       "source": "UFC"
     },
@@ -92,17 +103,6 @@
       "description": "UFC 337: Strickland vs Imavov 2 Set For February 20 In Orlando, Florida",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/121226-ufc-337-announcement-HERO.jpg?itok=CTemJ9Pi",
       "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Prelim Results | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
-      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
-      "pubDate": "Sun, 13 Dec 2026 02:00:00 GMT",
-      "published_at": "2026-12-13T02:00:00+00:00",
-      "description": "Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121226-Ethyn-Ewing-Punch-GettyImages-2309587128.jpg?itok=K-UQR0KJ",
-      "category": "UFC",
       "source": "UFC"
     }
   ]
