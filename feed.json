@@ -3,9 +3,42 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-16T17:00:07.847952+00:00",
+  "last_build_date": "2026-12-16T23:56:21.858170+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "UFC Brings Sports Diplomacy, Military Engagement And Youth Outreach To Bahrain",
+      "link": "https://www.ufc.com/news/ufc-brings-sports-diplomacy-military-engagement-and-youth-outreach-bahrain",
+      "guid": "https://www.ufc.com/news/ufc-brings-sports-diplomacy-military-engagement-and-youth-outreach-bahrain",
+      "pubDate": "Wed, 16 Dec 2026 21:17:00 GMT",
+      "published_at": "2026-12-16T21:17:00+00:00",
+      "description": "Sean Sharaf and Eryk Anders joined U.S. Marines, Bahrain’s Royal Guard and local youth as part of a historic partnership with the U.S. Department of State’s Sports Envoy Program",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/93504fd4-9311-4914-8329-35204d7bc2e1-2.jpg?itok=6kuTr_wv",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "UFC RETURNS TO ORLANDO WITH ACTION-PACKED CARD",
+      "link": "https://www.ufc.com/news/ufc-returns-orlando-action-packed-card",
+      "guid": "https://www.ufc.com/news/ufc-returns-orlando-action-packed-card",
+      "pubDate": "Wed, 16 Dec 2026 20:00:00 GMT",
+      "published_at": "2026-12-16T20:00:00+00:00",
+      "description": "FEATURED BOUTS: UFC MIDDLEWEIGHT CHAMPIONSHIP (#C) SEAN STRICKLAND vs (#3) NASSOURDINE IMAVOV | WELTERWEIGHT JORGE MASVIDAL vs MIKE PERRY",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/022727-ufc-337-strickland-vs-imavov-2-TEMP-HERO.jpg?itok=OQJoUJLD",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
+      "link": "https://www.ufc.com/news/ufc-partners-brands-and-nonprofit-organizations-support-youth-and-veterans-part-ufc-334-fight",
+      "guid": "https://www.ufc.com/news/ufc-partners-brands-and-nonprofit-organizations-support-youth-and-veterans-part-ufc-334-fight",
+      "pubDate": "Wed, 16 Dec 2026 19:30:00 GMT",
+      "published_at": "2026-12-16T19:30:00+00:00",
+      "description": "Latest UFC news: UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/111226MF096_UFCxBTS-2.jpg?itok=z1-vOjZI",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20",
       "link": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
@@ -70,39 +103,6 @@
       "description": "Dana White Fielded Questions From The Media At The UFC 335 Post-Fight Press Conference In Las Vegas",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309601918.jpg?itok=JEECDpvK",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "The Bigger Picture | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
-      "guid": "https://www.ufc.com/news/the-bigger-picture-ufc-335-oliveira-vs-lopes",
-      "pubDate": "Sun, 13 Dec 2026 18:33:00 GMT",
-      "published_at": "2026-12-13T18:33:00+00:00",
-      "description": "A Unique Idea For The BMF Title, Thoughts On The Heavyweight Championship Picture Highlight The Final Edition Of The Bigger Picture For 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121226-Alex-Pereira--Reacts-GettyImages-2309602801.jpg?itok=xp7rFef2",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Main Card Results | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
-      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
-      "pubDate": "Sun, 13 Dec 2026 05:33:00 GMT",
-      "published_at": "2026-12-13T05:33:00+00:00",
-      "description": "Live Results, Highlights, Post-Fight Interviews With The Main Card Winners And More From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-11/121226-ufc-335-oliveira-vs-lopes-EVENT-ART.jpg?itok=KNruJYi1",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS",
-      "link": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-      "guid": "https://www.ufc.com/news/ufc-returns-japan-first-time-10-years",
-      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
-      "published_at": "2026-12-13T05:00:00+00:00",
-      "description": "ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868",
-      "category": "UFC",
       "source": "UFC"
     }
   ]
