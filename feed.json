@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-16T05:51:18.062103+00:00",
+  "last_build_date": "2026-12-16T17:00:07.847952+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20",
+      "link": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
+      "guid": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
+      "pubDate": "Wed, 16 Dec 2026 15:49:00 GMT",
+      "published_at": "2026-12-16T15:49:00+00:00",
+      "description": "TICKETS GO ON SALE JANUARY 29 VIA AXS",
+      "image": "https://ufc.com/images/styles/card/s3/2022-12/Generic-London-Hero-Skyline.jpg?itok=uIEvL1tn",
+      "category": "UFC",
+      "source": "UFC"
+    },
+    {
+      "title": "Monthly Report | December 2026",
+      "link": "https://www.ufc.com/news/monthly-report-december-2026",
+      "guid": "https://www.ufc.com/news/monthly-report-december-2026",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 GMT",
+      "published_at": "2026-12-16T15:00:00+00:00",
+      "description": "Passing Out Trophies From The Final Month’s Action Inside The Octagon",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/121526-hero-alex-pereira_GettyImages-2309600687.jpg?itok=oXTZaA_f",
+      "category": "News",
+      "source": "UFC"
+    },
     {
       "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA",
       "link": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
@@ -81,28 +103,6 @@
       "description": "ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868",
       "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Official Scorecards | UFC 335: Oliveira vs Lopes",
-      "link": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-      "guid": "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards",
-      "pubDate": "Sun, 13 Dec 2026 05:00:00 GMT",
-      "published_at": "2026-12-13T05:00:00+00:00",
-      "description": "See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon",
-      "link": "https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry",
-      "guid": "https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry",
-      "pubDate": "Sun, 13 Dec 2026 04:00:00 GMT",
-      "published_at": "2026-12-13T04:00:00+00:00",
-      "description": "UFC 337: Strickland vs Imavov 2 Set For February 20 In Orlando, Florida",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121226-ufc-337-announcement-HERO.jpg?itok=CTemJ9Pi",
-      "category": "News",
       "source": "UFC"
     }
   ]

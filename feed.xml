@@ -5,8 +5,28 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:51:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:00:07 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20</title>
+      <link>https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20</guid>
+      <pubDate>Wed, 16 Dec 2026 15:49:00 GMT</pubDate>
+      <category>UFC</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2022-12/Generic-London-Hero-Skyline.jpg?itok=uIEvL1tn" alt="UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20" /></p>
+<p>TICKETS GO ON SALE JANUARY 29 VIA AXS</p>
+<p>Category: UFC</p>]]></description>
+    </item>
+    <item>
+      <title>Monthly Report | December 2026</title>
+      <link>https://www.ufc.com/news/monthly-report-december-2026</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/monthly-report-december-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/121526-hero-alex-pereira_GettyImages-2309600687.jpg?itok=oXTZaA_f" alt="Monthly Report | December 2026" /></p>
+<p>Passing Out Trophies From The Final Month’s Action Inside The Octagon</p>
+<p>Category: News</p>]]></description>
+    </item>
     <item>
       <title>Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA</title>
       <link>https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts</link>
@@ -76,26 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/03282027-UFC-JAPAN-RYI.jpg?itok=bPK46868" alt="UFC RETURNS TO JAPAN FOR THE FIRST TIME IN 10 YEARS" /></p>
 <p>ROAD TO UFC AND UFC FIGHT NIGHT IN NAGOYA SET FOR MARCH 27-28, 2027 AT STATE-OF-THE-ART IG ARENA</p>
 <p>Category: UFC</p>]]></description>
-    </item>
-    <item>
-      <title>Official Scorecards | UFC 335: Oliveira vs Lopes</title>
-      <link>https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-official-judges-scorecards</guid>
-      <pubDate>Sun, 13 Dec 2026 05:00:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/111416-Bruce-Buffer-HERO-GettyImages-2305172247.jpg.jpg?itok=opJEjjO2" alt="Official Scorecards | UFC 335: Oliveira vs Lopes" /></p>
-<p>See How The Judges Score Every Round Of Every Fight From UFC 335: Oliveira vs Lopes, Live From T-Mobile Arena In Las Vegas On December 12, 2026</p>
-<p>Category: UFC</p>]]></description>
-    </item>
-    <item>
-      <title>Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon</title>
-      <link>https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/sean-strickland-defends-middleweight-title-against-nassourdine-imavov-orlando-jorge-masvidal-mike-perry</guid>
-      <pubDate>Sun, 13 Dec 2026 04:00:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/121226-ufc-337-announcement-HERO.jpg?itok=CTemJ9Pi" alt="Sean Strickland Defends Middleweight Title Against Nassourdine Imavov In Orlando, Jorge Masvidal And Mike Perry Return To Octagon" /></p>
-<p>UFC 337: Strickland vs Imavov 2 Set For February 20 In Orlando, Florida</p>
-<p>Category: News</p>]]></description>
     </item>
   </channel>
 </rss>
