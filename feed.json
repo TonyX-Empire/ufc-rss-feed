@@ -3,9 +3,20 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-17T12:48:54.618862+00:00",
+  "last_build_date": "2026-12-17T19:38:37.597117+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
+      "link": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
+      "guid": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
+      "pubDate": "Thu, 17 Dec 2026 16:54:00 GMT",
+      "published_at": "2026-12-17T16:54:00+00:00",
+      "description": "Bakole's Ring Return Will Be Announced Shortly",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309434299.jpg?itok=XGVJtjkg",
+      "category": "Boxing",
+      "source": "UFC"
+    },
     {
       "title": "UFC Brings Sports Diplomacy, Military Engagement And Youth Outreach To Bahrain",
       "link": "https://www.ufc.com/news/ufc-brings-sports-diplomacy-military-engagement-and-youth-outreach-bahrain",
@@ -46,7 +57,7 @@
       "pubDate": "Wed, 16 Dec 2026 15:49:00 GMT",
       "published_at": "2026-12-16T15:49:00+00:00",
       "description": "TICKETS GO ON SALE JANUARY 29 VIA AXS",
-      "image": "https://ufc.com/images/styles/card/s3/2022-12/Generic-London-Hero-Skyline.jpg?itok=uIEvL1tn",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/UFC-London-2026-general-generic-skyline-hero-tower-bridge.jpg?itok=iV2t87x4",
       "category": "UFC",
       "source": "UFC"
     },
@@ -91,17 +102,6 @@
       "published_at": "2026-12-14T20:08:00+00:00",
       "description": "A New Chapter In Kazakhstan’s Combat Sports Story Begins Next Year, As UFC And Zuffa Boxing Take Center Stage In Almaty",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/RYIHeader_1920x1080_0.jpg?itok=TWdJYgcC",
-      "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "Dana White On UFC 335, Thoughts On 2026, Zuffa Boxing’s First Year + More",
-      "link": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
-      "guid": "https://www.ufc.com/news/dana-white-ufc-335-thoughts-2026-zuffa-boxings-first-year-more",
-      "pubDate": "Mon, 14 Dec 2026 16:55:00 GMT",
-      "published_at": "2026-12-14T16:55:00+00:00",
-      "description": "Dana White Fielded Questions From The Media At The UFC 335 Post-Fight Press Conference In Las Vegas",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309601918.jpg?itok=JEECDpvK",
       "category": "Boxing",
       "source": "UFC"
     }
