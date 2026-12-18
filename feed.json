@@ -3,9 +3,42 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-18T17:37:33.441301+00:00",
+  "last_build_date": "2026-12-18T21:49:42.630134+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Martin Bakole & Johnny Fisher to Co-Headline Massive Zuffa Boxing 17 In London",
+      "link": "https://www.ufc.com/news/martin-bakole-johnny-fisher-co-headline-massive-zuffa-boxing-17-london",
+      "guid": "https://www.ufc.com/news/martin-bakole-johnny-fisher-co-headline-massive-zuffa-boxing-17-london",
+      "pubDate": "Fri, 18 Dec 2026 18:45:00 GMT",
+      "published_at": "2026-12-18T18:45:00+00:00",
+      "description": "Heavyweights To Be Featured At Copper Box Arena On February 27, 2027",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/MixCollage-18-Dec-2026-10-45-AM-1827.jpg?itok=O37cIQGF",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Understanding Boxing Weight Classes",
+      "link": "https://www.ufc.com/news/understanding-boxing-weight-classes",
+      "guid": "https://www.ufc.com/news/understanding-boxing-weight-classes",
+      "pubDate": "Fri, 18 Dec 2026 18:31:00 GMT",
+      "published_at": "2026-12-18T18:31:00+00:00",
+      "description": "An Overview Of Every Zuffa Boxing Weight Class And How Zuffa Boxing Weigh-Ins Operate",
+      "image": "https://ufc.com/images/styles/card/s3/2026-01/zuffa-boxing-generic-hero.jpg?itok=JATvgFLj",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "The Ultimate Fight Card 2026",
+      "link": "https://www.ufc.com/news/ultimate-fight-card-2026",
+      "guid": "https://www.ufc.com/news/ultimate-fight-card-2026",
+      "pubDate": "Fri, 18 Dec 2026 17:33:00 GMT",
+      "published_at": "2026-12-18T17:33:00+00:00",
+      "description": "Building The Best Card Possible With One Fight From Each Lineup Spot Throughout The Year",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/121826-hero-justin-gaethje_GettyImages-2281638726.jpg?itok=3gJqAp2f",
+      "category": "News",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing | Year One In Review",
       "link": "https://www.ufc.com/news/zuffa-boxing-year-one-review",
@@ -69,39 +102,6 @@
       "published_at": "2026-12-16T15:49:00+00:00",
       "description": "TICKETS GO ON SALE JANUARY 29 VIA AXS",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/UFC-London-2026-general-generic-skyline-hero-tower-bridge.jpg?itok=iV2t87x4",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Monthly Report | December 2026",
-      "link": "https://www.ufc.com/news/monthly-report-december-2026",
-      "guid": "https://www.ufc.com/news/monthly-report-december-2026",
-      "pubDate": "Wed, 16 Dec 2026 15:00:00 GMT",
-      "published_at": "2026-12-16T15:00:00+00:00",
-      "description": "Passing Out Trophies From The Final Month’s Action Inside The Octagon",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121526-hero-alex-pereira_GettyImages-2309600687.jpg?itok=oXTZaA_f",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Inside The Making Of 'Martial War,' Aidan White's New Manga Inspired By MMA",
-      "link": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
-      "guid": "https://www.ufc.com/news/inside-making-martial-war-aidan-whites-new-manga-inspired-by-mixed-martial-arts",
-      "pubDate": "Tue, 15 Dec 2026 17:00:00 GMT",
-      "published_at": "2026-12-15T17:00:00+00:00",
-      "description": "'Martial War' Volume 1 Is Now Available For Pre-Order On Amazon",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121026-martial-war-story-HERO.jpg?itok=wvzlN6h1",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC And U.S. Army Announce Official Marketing Partnership",
-      "link": "https://www.ufc.com/news/ufc-and-us-army-announce-official-marketing-partnership",
-      "guid": "https://www.ufc.com/news/ufc-and-us-army-announce-official-marketing-partnership",
-      "pubDate": "Tue, 15 Dec 2026 13:00:00 GMT",
-      "published_at": "2026-12-15T13:00:00+00:00",
-      "description": "Collaboration Connects UFC Fans With Army Stories Of Discipline, Skill And Service",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/060626-general-octagon-GettyImages-2280245979.jpg?itok=g6tjdeyF",
       "category": "UFC",
       "source": "UFC"
     }
