@@ -3,9 +3,20 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-19T11:49:58.640554+00:00",
+  "last_build_date": "2026-12-19T16:54:00.599607+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Ilia Topuria Steps Into Mob Control!",
+      "link": "https://www.ufc.com/news/ilia-topuria-steps-mob-control",
+      "guid": "https://www.ufc.com/news/ilia-topuria-steps-mob-control",
+      "pubDate": "Sat, 19 Dec 2026 15:37:00 GMT",
+      "published_at": "2026-12-19T15:37:00+00:00",
+      "description": "UFC Teams Up With Mob Control To Bring Ilia Topuria Into The Game",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/1-MOC_2612_UFC_Hero_Image.jpg?itok=JA5KuFEy",
+      "category": "News",
+      "source": "UFC"
+    },
     {
       "title": "Martin Bakole & Johnny Fisher to Co-Headline Massive Zuffa Boxing 17 In London",
       "link": "https://www.ufc.com/news/martin-bakole-johnny-fisher-co-headline-massive-zuffa-boxing-17-london",
@@ -91,17 +102,6 @@
       "published_at": "2026-12-16T19:30:00+00:00",
       "description": "Latest UFC news: UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/111226MF096_UFCxBTS-2.jpg?itok=z1-vOjZI",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC RETURNS TO LONDON FOR AN ELECTRIC NIGHT AT THE O2 ON MARCH 20",
-      "link": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
-      "guid": "https://www.ufc.com/news/ufc-returns-london-electric-night-o2-march-20",
-      "pubDate": "Wed, 16 Dec 2026 15:49:00 GMT",
-      "published_at": "2026-12-16T15:49:00+00:00",
-      "description": "TICKETS GO ON SALE JANUARY 29 VIA AXS",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/UFC-London-2026-general-generic-skyline-hero-tower-bridge.jpg?itok=iV2t87x4",
       "category": "UFC",
       "source": "UFC"
     }
