@@ -3,9 +3,42 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-21T14:53:19.570872+00:00",
+  "last_build_date": "2026-12-21T22:29:06.857166+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Zuffa Boxing | Best Moments Of 2026",
+      "link": "https://www.ufc.com/news/zuffa-boxing-best-moments-2026",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-best-moments-2026",
+      "pubDate": "Mon, 21 Dec 2026 18:55:00 GMT",
+      "published_at": "2026-12-21T18:55:00+00:00",
+      "description": "Showcasing A Fistful Of Top Performances From Zuffa Boxing’s First Year.",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122126-hero-jai-opetaia_GettyImages-2291390651.jpg?itok=KYpyOd3O",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "The Newcomers | UFC.com 2026 Awards",
+      "link": "https://www.ufc.com/news/newcomers-ufccom-2026-awards",
+      "guid": "https://www.ufc.com/news/newcomers-ufccom-2026-awards",
+      "pubDate": "Mon, 21 Dec 2026 18:21:00 GMT",
+      "published_at": "2026-12-21T18:21:00+00:00",
+      "description": "Acknowledging The UFC’s Top First-Year Talents | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122126-hero-damian-pinas_GettyImages-2309591321.jpg?itok=HnIKAxrv",
+      "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+",
+      "link": "https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount",
+      "pubDate": "Mon, 21 Dec 2026 16:09:00 GMT",
+      "published_at": "2026-12-21T16:09:00+00:00",
+      "description": "Edgar Berlanga vs Undefeated Connor Coyle Headlines Zuffa Boxing 15 at The Chelsea at The Cosmopolitan of Las Vegas. Tickets Go on Sale Tuesday, December 22; Presale Begins Today.",
+      "image": "https://ufc.com/images/styles/card/s3/2026-07/250726-hero-edgar-berlanga_ZB.jpg?itok=WlUHd7mg",
+      "category": "Boxing",
+      "source": "UFC"
+    },
     {
       "title": "Ilia Topuria Steps Into Mob Control!",
       "link": "https://www.ufc.com/news/ilia-topuria-steps-mob-control",
@@ -70,39 +103,6 @@
       "description": "Bakole's Ring Return Will Be Announced Shortly",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309434299.jpg?itok=XGVJtjkg",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC Brings Sports Diplomacy, Military Engagement And Youth Outreach To Bahrain",
-      "link": "https://www.ufc.com/news/ufc-brings-sports-diplomacy-military-engagement-and-youth-outreach-bahrain",
-      "guid": "https://www.ufc.com/news/ufc-brings-sports-diplomacy-military-engagement-and-youth-outreach-bahrain",
-      "pubDate": "Wed, 16 Dec 2026 21:17:00 GMT",
-      "published_at": "2026-12-16T21:17:00+00:00",
-      "description": "Sean Sharaf and Eryk Anders joined U.S. Marines, Bahrain’s Royal Guard and local youth as part of a historic partnership with the U.S. Department of State’s Sports Envoy Program",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/93504fd4-9311-4914-8329-35204d7bc2e1-2.jpg?itok=6kuTr_wv",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC RETURNS TO ORLANDO WITH ACTION-PACKED CARD",
-      "link": "https://www.ufc.com/news/ufc-returns-orlando-action-packed-card",
-      "guid": "https://www.ufc.com/news/ufc-returns-orlando-action-packed-card",
-      "pubDate": "Wed, 16 Dec 2026 20:00:00 GMT",
-      "published_at": "2026-12-16T20:00:00+00:00",
-      "description": "FEATURED BOUTS: UFC MIDDLEWEIGHT CHAMPIONSHIP (#C) SEAN STRICKLAND vs (#3) NASSOURDINE IMAVOV | WELTERWEIGHT JORGE MASVIDAL vs MIKE PERRY",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/022727-ufc-337-strickland-vs-imavov-2-TEMP-HERO.jpg?itok=OQJoUJLD",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
-      "link": "https://www.ufc.com/news/ufc-partners-brands-and-nonprofit-organizations-support-youth-and-veterans-part-ufc-334-fight",
-      "guid": "https://www.ufc.com/news/ufc-partners-brands-and-nonprofit-organizations-support-youth-and-veterans-part-ufc-334-fight",
-      "pubDate": "Wed, 16 Dec 2026 19:30:00 GMT",
-      "published_at": "2026-12-16T19:30:00+00:00",
-      "description": "Latest UFC news: UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/111226MF096_UFCxBTS-2.jpg?itok=z1-vOjZI",
-      "category": "UFC",
       "source": "UFC"
     }
   ]
