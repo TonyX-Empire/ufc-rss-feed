@@ -5,8 +5,28 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:36:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:55:11 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zuffa Boxing | Top 5 Fastest KOs of 2026</title>
+      <link>https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026</guid>
+      <pubDate>Tue, 22 Dec 2026 18:57:00 GMT</pubDate>
+      <category>Boxing</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122226-hero-stevie-mckenna_GettyImages-2291338168.jpg?itok=3tcKN8xE" alt="Zuffa Boxing | Top 5 Fastest KOs of 2026" /></p>
+<p>Recap A Fistful Of Fast Finishes From Zuffa Boxing’s First Year.</p>
+<p>Category: Boxing</p>]]></description>
+    </item>
+    <item>
+      <title>The Submissions | UFC.com 2026 Awards</title>
+      <link>https://www.ufc.com/news/the-submissions-ufccom-2026-awards</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/the-submissions-ufccom-2026-awards</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/062026-Murtazali-Magomedov-Reacts-GettyImages-2282554172.jpg?itok=_ohLaIuL" alt="The Submissions | UFC.com 2026 Awards" /></p>
+<p>Acknowledging The UFC’s Best Submissions Of The Year | Annual Thomas Gerbasi Staff Awards</p>
+<p>Category: News</p>]]></description>
+    </item>
     <item>
       <title>Zuffa Boxing | Best Moments Of 2026</title>
       <link>https://www.ufc.com/news/zuffa-boxing-best-moments-2026</link>
@@ -76,26 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/121826-hero-justin-gaethje_GettyImages-2281638726.jpg?itok=3gJqAp2f" alt="The Ultimate Fight Card 2026" /></p>
 <p>Building The Best Card Possible With One Fight From Each Lineup Spot Throughout The Year</p>
 <p>Category: News</p>]]></description>
-    </item>
-    <item>
-      <title>Zuffa Boxing | Year One In Review</title>
-      <link>https://www.ufc.com/news/zuffa-boxing-year-one-review</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-year-one-review</guid>
-      <pubDate>Fri, 18 Dec 2026 17:05:00 GMT</pubDate>
-      <category>Boxing</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/generic-zuffa-boxing-ring_GettyImages-2307634468.jpg?itok=UCH6l2Qv" alt="Zuffa Boxing | Year One In Review" /></p>
-<p>The Landmark First Year Of Zuffa Boxing Action Is In The Books. Here’s How It All Went Down In 2026.</p>
-<p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING</title>
-      <link>https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing</guid>
-      <pubDate>Thu, 17 Dec 2026 16:54:00 GMT</pubDate>
-      <category>Boxing</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309434299.jpg?itok=XGVJtjkg" alt="HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING" /></p>
-<p>Bakole's Ring Return Will Be Announced Shortly</p>
-<p>Category: Boxing</p>]]></description>
     </item>
   </channel>
 </rss>

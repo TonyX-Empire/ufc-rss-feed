@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-22T16:36:48.127380+00:00",
+  "last_build_date": "2026-12-22T22:55:11.216080+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Zuffa Boxing | Top 5 Fastest KOs of 2026",
+      "link": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
+      "pubDate": "Tue, 22 Dec 2026 18:57:00 GMT",
+      "published_at": "2026-12-22T18:57:00+00:00",
+      "description": "Recap A Fistful Of Fast Finishes From Zuffa Boxing’s First Year.",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122226-hero-stevie-mckenna_GettyImages-2291338168.jpg?itok=3tcKN8xE",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "The Submissions | UFC.com 2026 Awards",
+      "link": "https://www.ufc.com/news/the-submissions-ufccom-2026-awards",
+      "guid": "https://www.ufc.com/news/the-submissions-ufccom-2026-awards",
+      "pubDate": "Tue, 22 Dec 2026 18:00:00 GMT",
+      "published_at": "2026-12-22T18:00:00+00:00",
+      "description": "Acknowledging The UFC’s Best Submissions Of The Year | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/062026-Murtazali-Magomedov-Reacts-GettyImages-2282554172.jpg?itok=_ohLaIuL",
+      "category": "News",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing | Best Moments Of 2026",
       "link": "https://www.ufc.com/news/zuffa-boxing-best-moments-2026",
@@ -81,28 +103,6 @@
       "description": "Building The Best Card Possible With One Fight From Each Lineup Spot Throughout The Year",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/121826-hero-justin-gaethje_GettyImages-2281638726.jpg?itok=3gJqAp2f",
       "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Zuffa Boxing | Year One In Review",
-      "link": "https://www.ufc.com/news/zuffa-boxing-year-one-review",
-      "guid": "https://www.ufc.com/news/zuffa-boxing-year-one-review",
-      "pubDate": "Fri, 18 Dec 2026 17:05:00 GMT",
-      "published_at": "2026-12-18T17:05:00+00:00",
-      "description": "The Landmark First Year Of Zuffa Boxing Action Is In The Books. Here’s How It All Went Down In 2026.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/generic-zuffa-boxing-ring_GettyImages-2307634468.jpg?itok=UCH6l2Qv",
-      "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
-      "link": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
-      "guid": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
-      "pubDate": "Thu, 17 Dec 2026 16:54:00 GMT",
-      "published_at": "2026-12-17T16:54:00+00:00",
-      "description": "Bakole's Ring Return Will Be Announced Shortly",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/GettyImages-2309434299.jpg?itok=XGVJtjkg",
-      "category": "Boxing",
       "source": "UFC"
     }
   ]
