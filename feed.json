@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-23T13:32:26.863380+00:00",
+  "last_build_date": "2026-12-23T20:32:35.804222+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Zuffa Boxing | Comebacks Of The Year 2026",
+      "link": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
+      "pubDate": "Wed, 23 Dec 2026 17:56:00 GMT",
+      "published_at": "2026-12-23T17:56:00+00:00",
+      "description": "We Bring You A Hat-Trick Of Come-From-Behind Victories As A Trio Of Fighters Turned Imminent Defeat Into Glorious Victory Inside The Zuffa Boxing Ring.",
+      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/122326-hero-chev-clarke_GettyImages-2291374434.jpg?itok=tUQcs1QQ",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "Search results | UFC",
+      "link": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
+      "guid": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
+      "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
+      "published_at": "2026-12-23T16:30:00+00:00",
+      "description": "Latest UFC news: Search results | UFC",
+      "image": "",
+      "category": "UFC",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing | Top 5 Fastest KOs of 2026",
       "link": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
@@ -81,28 +103,6 @@
       "description": "Heavyweights To Be Featured At Copper Box Arena On February 27, 2027",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/MixCollage-18-Dec-2026-10-45-AM-1827.jpg?itok=O37cIQGF",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "Understanding Boxing Weight Classes",
-      "link": "https://www.ufc.com/news/understanding-boxing-weight-classes",
-      "guid": "https://www.ufc.com/news/understanding-boxing-weight-classes",
-      "pubDate": "Fri, 18 Dec 2026 18:31:00 GMT",
-      "published_at": "2026-12-18T18:31:00+00:00",
-      "description": "An Overview Of Every Zuffa Boxing Weight Class And How Zuffa Boxing Weigh-Ins Operate",
-      "image": "https://ufc.com/images/styles/card/s3/2026-01/zuffa-boxing-generic-hero.jpg?itok=JATvgFLj",
-      "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "The Ultimate Fight Card 2026",
-      "link": "https://www.ufc.com/news/ultimate-fight-card-2026",
-      "guid": "https://www.ufc.com/news/ultimate-fight-card-2026",
-      "pubDate": "Fri, 18 Dec 2026 17:33:00 GMT",
-      "published_at": "2026-12-18T17:33:00+00:00",
-      "description": "Building The Best Card Possible With One Fight From Each Lineup Spot Throughout The Year",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/121826-hero-justin-gaethje_GettyImages-2281638726.jpg?itok=3gJqAp2f",
-      "category": "News",
       "source": "UFC"
     }
   ]

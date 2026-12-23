@@ -5,8 +5,27 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:32:26 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:32:35 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zuffa Boxing | Comebacks Of The Year 2026</title>
+      <link>https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026</guid>
+      <pubDate>Wed, 23 Dec 2026 17:56:00 GMT</pubDate>
+      <category>Boxing</category>
+      <description><![CDATA[<p><img src="https://www.ufc.com/s3/files/styles/card/s3/2026-12/122326-hero-chev-clarke_GettyImages-2291374434.jpg?itok=tUQcs1QQ" alt="Zuffa Boxing | Comebacks Of The Year 2026" /></p>
+<p>We Bring You A Hat-Trick Of Come-From-Behind Victories As A Trio Of Fighters Turned Imminent Defeat Into Glorious Victory Inside The Zuffa Boxing Ring.</p>
+<p>Category: Boxing</p>]]></description>
+    </item>
+    <item>
+      <title>Search results | UFC</title>
+      <link>https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</guid>
+      <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
+      <category>UFC</category>
+      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
+<p>Category: UFC</p>]]></description>
+    </item>
     <item>
       <title>Zuffa Boxing | Top 5 Fastest KOs of 2026</title>
       <link>https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026</link>
@@ -76,26 +95,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/MixCollage-18-Dec-2026-10-45-AM-1827.jpg?itok=O37cIQGF" alt="Martin Bakole &amp; Johnny Fisher to Co-Headline Massive Zuffa Boxing 17 In London" /></p>
 <p>Heavyweights To Be Featured At Copper Box Arena On February 27, 2027</p>
 <p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>Understanding Boxing Weight Classes</title>
-      <link>https://www.ufc.com/news/understanding-boxing-weight-classes</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/understanding-boxing-weight-classes</guid>
-      <pubDate>Fri, 18 Dec 2026 18:31:00 GMT</pubDate>
-      <category>Boxing</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-01/zuffa-boxing-generic-hero.jpg?itok=JATvgFLj" alt="Understanding Boxing Weight Classes" /></p>
-<p>An Overview Of Every Zuffa Boxing Weight Class And How Zuffa Boxing Weigh-Ins Operate</p>
-<p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>The Ultimate Fight Card 2026</title>
-      <link>https://www.ufc.com/news/ultimate-fight-card-2026</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/ultimate-fight-card-2026</guid>
-      <pubDate>Fri, 18 Dec 2026 17:33:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/121826-hero-justin-gaethje_GettyImages-2281638726.jpg?itok=3gJqAp2f" alt="The Ultimate Fight Card 2026" /></p>
-<p>Building The Best Card Possible With One Fight From Each Lineup Spot Throughout The Year</p>
-<p>Category: News</p>]]></description>
     </item>
   </channel>
 </rss>
