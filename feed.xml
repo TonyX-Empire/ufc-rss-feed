@@ -5,8 +5,18 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:03:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:37:41 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Fights | UFC.com 2026 Awards</title>
+      <link>https://www.ufc.com/news/the-fights-ufccom-2026-awards</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/the-fights-ufccom-2026-awards</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/061426-Justin-Gaethje-Punch-GettyImages-2281638057_0.jpg?itok=2Mua2KHw" alt="The Fights | UFC.com 2026 Awards" /></p>
+<p>Three Contests And Two Fighters Dominated The Voting | Annual Thomas Gerbasi UFC Staff Awards</p>
+<p>Category: News</p>]]></description>
+    </item>
     <item>
       <title>Zuffa Boxing Heads To Atlantic City On Friday, February 5 Live On Paramount+</title>
       <link>https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus</link>
@@ -85,16 +95,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-07/250726-hero-edgar-berlanga_ZB.jpg?itok=WlUHd7mg" alt="ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+" /></p>
 <p>Edgar Berlanga vs Undefeated Connor Coyle Headlines Zuffa Boxing 15 at The Chelsea at The Cosmopolitan of Las Vegas. Tickets Go on Sale Tuesday, December 22; Presale Begins Today.</p>
 <p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>Ilia Topuria Steps Into Mob Control!</title>
-      <link>https://www.ufc.com/news/ilia-topuria-steps-mob-control</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/ilia-topuria-steps-mob-control</guid>
-      <pubDate>Sat, 19 Dec 2026 15:37:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/1-MOC_2612_UFC_Hero_Image.jpg?itok=JA5KuFEy" alt="Ilia Topuria Steps Into Mob Control!" /></p>
-<p>UFC Teams Up With Mob Control To Bring Ilia Topuria Into The Game</p>
-<p>Category: News</p>]]></description>
     </item>
   </channel>
 </rss>
