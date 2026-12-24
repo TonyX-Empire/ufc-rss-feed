@@ -3,9 +3,20 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-23T20:32:35.804222+00:00",
+  "last_build_date": "2026-12-24T01:18:20.126358+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Zuffa Boxing Heads To Atlantic City On Friday, February 5 Live On Paramount+",
+      "link": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
+      "pubDate": "Wed, 23 Dec 2026 22:00:00 GMT",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "description": "Undefeated Former World Champion Richardson Hitchins vs New Jersey Native Julian Rodriguez Headlines Zuffa Boxing 16 At Borgata Hotel Casino & Spa. Tickets On Sale December 30",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/zuffa-boxing-16-main-event-bout-announcement-clean.jpg?itok=RAagMg2R",
+      "category": "Boxing",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing | Comebacks Of The Year 2026",
       "link": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
@@ -13,7 +24,7 @@
       "pubDate": "Wed, 23 Dec 2026 17:56:00 GMT",
       "published_at": "2026-12-23T17:56:00+00:00",
       "description": "We Bring You A Hat-Trick Of Come-From-Behind Victories As A Trio Of Fighters Turned Imminent Defeat Into Glorious Victory Inside The Zuffa Boxing Ring.",
-      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/122326-hero-chev-clarke_GettyImages-2291374434.jpg?itok=tUQcs1QQ",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-chev-clarke_GettyImages-2291374434.jpg?itok=tUQcs1QQ",
       "category": "Boxing",
       "source": "UFC"
     },
@@ -92,17 +103,6 @@
       "description": "UFC Teams Up With Mob Control To Bring Ilia Topuria Into The Game",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/1-MOC_2612_UFC_Hero_Image.jpg?itok=JA5KuFEy",
       "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Martin Bakole & Johnny Fisher to Co-Headline Massive Zuffa Boxing 17 In London",
-      "link": "https://www.ufc.com/news/martin-bakole-johnny-fisher-co-headline-massive-zuffa-boxing-17-london",
-      "guid": "https://www.ufc.com/news/martin-bakole-johnny-fisher-co-headline-massive-zuffa-boxing-17-london",
-      "pubDate": "Fri, 18 Dec 2026 18:45:00 GMT",
-      "published_at": "2026-12-18T18:45:00+00:00",
-      "description": "Heavyweights To Be Featured At Copper Box Arena On February 27, 2027",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/MixCollage-18-Dec-2026-10-45-AM-1827.jpg?itok=O37cIQGF",
-      "category": "Boxing",
       "source": "UFC"
     }
   ]
