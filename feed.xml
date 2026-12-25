@@ -5,8 +5,17 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:10:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:38:07 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Search results | UFC</title>
+      <link>https://www.ufc.com/news/fighters-ufccom-2026-awards</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/fighters-ufccom-2026-awards</guid>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
+      <category>UFC</category>
+      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
+<p>Category: UFC</p>]]></description>
+    </item>
     <item>
       <title>The Fights | UFC.com 2026 Awards</title>
       <link>https://www.ufc.com/news/the-fights-ufccom-2026-awards</link>
@@ -86,16 +95,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122126-hero-damian-pinas_GettyImages-2309591321.jpg?itok=HnIKAxrv" alt="The Newcomers | UFC.com 2026 Awards" /></p>
 <p>Acknowledging The UFC’s Top First-Year Talents | Annual Thomas Gerbasi Staff Awards</p>
 <p>Category: News</p>]]></description>
-    </item>
-    <item>
-      <title>ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+</title>
-      <link>https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount</guid>
-      <pubDate>Mon, 21 Dec 2026 16:09:00 GMT</pubDate>
-      <category>Boxing</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-07/250726-hero-edgar-berlanga_ZB.jpg?itok=WlUHd7mg" alt="ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+" /></p>
-<p>Edgar Berlanga vs Undefeated Connor Coyle Headlines Zuffa Boxing 15 at The Chelsea at The Cosmopolitan of Las Vegas. Tickets Go on Sale Tuesday, December 22; Presale Begins Today.</p>
-<p>Category: Boxing</p>]]></description>
     </item>
   </channel>
 </rss>
