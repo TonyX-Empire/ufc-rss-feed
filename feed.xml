@@ -5,7 +5,7 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:38:07 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:01:19 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Search results | UFC</title>
@@ -47,14 +47,13 @@
 <p>Category: Boxing</p>]]></description>
     </item>
     <item>
-      <title>The Knockouts | UFC.com 2026 Awards</title>
+      <title>Search results | UFC</title>
       <link>https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</link>
       <guid isPermaLink="true">https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</guid>
       <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD" alt="The Knockouts | UFC.com 2026 Awards" /></p>
-<p>Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards</p>
-<p>Category: News</p>]]></description>
+      <category>UFC</category>
+      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
+<p>Category: UFC</p>]]></description>
     </item>
     <item>
       <title>Zuffa Boxing | Top 5 Fastest KOs of 2026</title>
