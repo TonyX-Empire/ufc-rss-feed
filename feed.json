@@ -3,7 +3,7 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-26T17:36:27.836398+00:00",
+  "last_build_date": "2026-12-26T21:38:33.281043+00:00",
   "item_count": 9,
   "items": [
     {
@@ -13,19 +13,19 @@
       "pubDate": "Sat, 26 Dec 2026 16:00:00 GMT",
       "published_at": "2026-12-26T16:00:00+00:00",
       "description": "We Take A Look Back At Some Of Zuffa Boxing’s Biggest Upset Victories Of 2026.",
-      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/122326-hero-alexander-vastro_GettyImages-2304578370.jpg?itok=jbQsYNz4",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-alexander-vastro_GettyImages-2304578370.jpg?itok=jbQsYNz4",
       "category": "Boxing",
       "source": "UFC"
     },
     {
-      "title": "The Fighters | UFC.com 2026 Awards",
+      "title": "Search results | UFC",
       "link": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
       "pubDate": "Fri, 25 Dec 2026 17:00:00 GMT",
       "published_at": "2026-12-25T17:00:00+00:00",
-      "description": "Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu",
-      "category": "News",
+      "description": "Latest UFC news: Search results | UFC",
+      "image": "",
+      "category": "UFC",
       "source": "UFC"
     },
     {
@@ -62,14 +62,14 @@
       "source": "UFC"
     },
     {
-      "title": "The Knockouts | UFC.com 2026 Awards",
+      "title": "Search results | UFC",
       "link": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
       "published_at": "2026-12-23T16:30:00+00:00",
-      "description": "Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD",
-      "category": "News",
+      "description": "Latest UFC news: Search results | UFC",
+      "image": "",
+      "category": "UFC",
       "source": "UFC"
     },
     {
