@@ -3,18 +3,29 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-26T09:41:08.159439+00:00",
+  "last_build_date": "2026-12-26T17:36:27.836398+00:00",
   "item_count": 9,
   "items": [
     {
-      "title": "Search results | UFC",
+      "title": "Zuffa Boxing | Biggest Upsets Of 2026",
+      "link": "https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026",
+      "pubDate": "Sat, 26 Dec 2026 16:00:00 GMT",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "description": "We Take A Look Back At Some Of Zuffa Boxing’s Biggest Upset Victories Of 2026.",
+      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/122326-hero-alexander-vastro_GettyImages-2304578370.jpg?itok=jbQsYNz4",
+      "category": "Boxing",
+      "source": "UFC"
+    },
+    {
+      "title": "The Fighters | UFC.com 2026 Awards",
       "link": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
       "pubDate": "Fri, 25 Dec 2026 17:00:00 GMT",
       "published_at": "2026-12-25T17:00:00+00:00",
-      "description": "Latest UFC news: Search results | UFC",
-      "image": "",
-      "category": "UFC",
+      "description": "Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu",
+      "category": "News",
       "source": "UFC"
     },
     {
@@ -51,14 +62,14 @@
       "source": "UFC"
     },
     {
-      "title": "Search results | UFC",
+      "title": "The Knockouts | UFC.com 2026 Awards",
       "link": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
       "published_at": "2026-12-23T16:30:00+00:00",
-      "description": "Latest UFC news: Search results | UFC",
-      "image": "",
-      "category": "UFC",
+      "description": "Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD",
+      "category": "News",
       "source": "UFC"
     },
     {
@@ -92,17 +103,6 @@
       "description": "Showcasing A Fistful Of Top Performances From Zuffa Boxing’s First Year.",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/122126-hero-jai-opetaia_GettyImages-2291390651.jpg?itok=KYpyOd3O",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "The Newcomers | UFC.com 2026 Awards",
-      "link": "https://www.ufc.com/news/newcomers-ufccom-2026-awards",
-      "guid": "https://www.ufc.com/news/newcomers-ufccom-2026-awards",
-      "pubDate": "Mon, 21 Dec 2026 18:21:00 GMT",
-      "published_at": "2026-12-21T18:21:00+00:00",
-      "description": "Acknowledging The UFC’s Top First-Year Talents | Annual Thomas Gerbasi Staff Awards",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/122126-hero-damian-pinas_GettyImages-2309591321.jpg?itok=HnIKAxrv",
-      "category": "News",
       "source": "UFC"
     }
   ]

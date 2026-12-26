@@ -5,16 +5,27 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:41:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:36:27 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Search results | UFC</title>
+      <title>Zuffa Boxing | Biggest Upsets Of 2026</title>
+      <link>https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Boxing</category>
+      <description><![CDATA[<p><img src="https://www.ufc.com/s3/files/styles/card/s3/2026-12/122326-hero-alexander-vastro_GettyImages-2304578370.jpg?itok=jbQsYNz4" alt="Zuffa Boxing | Biggest Upsets Of 2026" /></p>
+<p>We Take A Look Back At Some Of Zuffa Boxing’s Biggest Upset Victories Of 2026.</p>
+<p>Category: Boxing</p>]]></description>
+    </item>
+    <item>
+      <title>The Fighters | UFC.com 2026 Awards</title>
       <link>https://www.ufc.com/news/fighters-ufccom-2026-awards</link>
       <guid isPermaLink="true">https://www.ufc.com/news/fighters-ufccom-2026-awards</guid>
       <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
-<p>Category: UFC</p>]]></description>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu" alt="The Fighters | UFC.com 2026 Awards" /></p>
+<p>Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards</p>
+<p>Category: News</p>]]></description>
     </item>
     <item>
       <title>The Fights | UFC.com 2026 Awards</title>
@@ -47,13 +58,14 @@
 <p>Category: Boxing</p>]]></description>
     </item>
     <item>
-      <title>Search results | UFC</title>
+      <title>The Knockouts | UFC.com 2026 Awards</title>
       <link>https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</link>
       <guid isPermaLink="true">https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</guid>
       <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
-<p>Category: UFC</p>]]></description>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD" alt="The Knockouts | UFC.com 2026 Awards" /></p>
+<p>Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards</p>
+<p>Category: News</p>]]></description>
     </item>
     <item>
       <title>Zuffa Boxing | Top 5 Fastest KOs of 2026</title>
@@ -84,16 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122126-hero-jai-opetaia_GettyImages-2291390651.jpg?itok=KYpyOd3O" alt="Zuffa Boxing | Best Moments Of 2026" /></p>
 <p>Showcasing A Fistful Of Top Performances From Zuffa Boxing’s First Year.</p>
 <p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>The Newcomers | UFC.com 2026 Awards</title>
-      <link>https://www.ufc.com/news/newcomers-ufccom-2026-awards</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/newcomers-ufccom-2026-awards</guid>
-      <pubDate>Mon, 21 Dec 2026 18:21:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122126-hero-damian-pinas_GettyImages-2309591321.jpg?itok=HnIKAxrv" alt="The Newcomers | UFC.com 2026 Awards" /></p>
-<p>Acknowledging The UFC’s Top First-Year Talents | Annual Thomas Gerbasi Staff Awards</p>
-<p>Category: News</p>]]></description>
     </item>
   </channel>
 </rss>
