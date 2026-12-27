@@ -5,8 +5,18 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:59:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:34:40 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zuffa Boxing | Best Knockouts Of 2026</title>
+      <link>https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026</guid>
+      <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Boxing</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122326-hero-tony-hirsch-jr_GettyImages-2291366586.jpg?itok=isZ_TUB8" alt="Zuffa Boxing | Best Knockouts Of 2026" /></p>
+<p>The Zuffa Boxing Ring Has Been The Stage For A Host Of Memorable Knockouts In 2026. Here’s A Selection Of The Best Finishes Of The Year.</p>
+<p>Category: Boxing</p>]]></description>
+    </item>
     <item>
       <title>Zuffa Boxing | Biggest Upsets Of 2026</title>
       <link>https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026</link>
@@ -85,16 +95,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/062026-Murtazali-Magomedov-Reacts-GettyImages-2282554172.jpg?itok=_ohLaIuL" alt="The Submissions | UFC.com 2026 Awards" /></p>
 <p>Acknowledging The UFC’s Best Submissions Of The Year | Annual Thomas Gerbasi Staff Awards</p>
 <p>Category: News</p>]]></description>
-    </item>
-    <item>
-      <title>Zuffa Boxing | Best Moments Of 2026</title>
-      <link>https://www.ufc.com/news/zuffa-boxing-best-moments-2026</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-best-moments-2026</guid>
-      <pubDate>Mon, 21 Dec 2026 18:55:00 GMT</pubDate>
-      <category>Boxing</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122126-hero-jai-opetaia_GettyImages-2291390651.jpg?itok=KYpyOd3O" alt="Zuffa Boxing | Best Moments Of 2026" /></p>
-<p>Showcasing A Fistful Of Top Performances From Zuffa Boxing’s First Year.</p>
-<p>Category: Boxing</p>]]></description>
     </item>
   </channel>
 </rss>
