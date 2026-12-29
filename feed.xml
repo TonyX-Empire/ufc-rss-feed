@@ -5,8 +5,18 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:17:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:54:43 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zuffa Boxing | Best Rounds Of The Year 2026</title>
+      <link>https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026</guid>
+      <pubDate>Tue, 29 Dec 2026 00:59:00 GMT</pubDate>
+      <category>Boxing</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122826-hero-oscar-perez_GettyImages-2291393256.jpg?itok=x1Qwb_Zi" alt="Zuffa Boxing | Best Rounds Of The Year 2026" /></p>
+<p>Recap Three Thrilling Rounds From 2026 As We Look Back On A Trio Of Spectacular Stanzas From Zuffa Boxing’s First Year.</p>
+<p>Category: Boxing</p>]]></description>
+    </item>
     <item>
       <title>Zuffa Boxing | Best Knockouts Of 2026</title>
       <link>https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026</link>
@@ -28,13 +38,14 @@
 <p>Category: Boxing</p>]]></description>
     </item>
     <item>
-      <title>Search results | UFC</title>
+      <title>The Fighters | UFC.com 2026 Awards</title>
       <link>https://www.ufc.com/news/fighters-ufccom-2026-awards</link>
       <guid isPermaLink="true">https://www.ufc.com/news/fighters-ufccom-2026-awards</guid>
       <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
-<p>Category: UFC</p>]]></description>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu" alt="The Fighters | UFC.com 2026 Awards" /></p>
+<p>Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards</p>
+<p>Category: News</p>]]></description>
     </item>
     <item>
       <title>The Fights | UFC.com 2026 Awards</title>
@@ -67,13 +78,14 @@
 <p>Category: Boxing</p>]]></description>
     </item>
     <item>
-      <title>Search results | UFC</title>
+      <title>The Knockouts | UFC.com 2026 Awards</title>
       <link>https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</link>
       <guid isPermaLink="true">https://www.ufc.com/news/the-knockouts-ufccom-2026-awards</guid>
       <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
-      <category>UFC</category>
-      <description><![CDATA[<p>Latest UFC news: Search results | UFC</p>
-<p>Category: UFC</p>]]></description>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD" alt="The Knockouts | UFC.com 2026 Awards" /></p>
+<p>Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards</p>
+<p>Category: News</p>]]></description>
     </item>
     <item>
       <title>Zuffa Boxing | Top 5 Fastest KOs of 2026</title>
@@ -84,16 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122226-hero-stevie-mckenna_GettyImages-2291338168.jpg?itok=3tcKN8xE" alt="Zuffa Boxing | Top 5 Fastest KOs of 2026" /></p>
 <p>Recap A Fistful Of Fast Finishes From Zuffa Boxing’s First Year.</p>
 <p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>The Submissions | UFC.com 2026 Awards</title>
-      <link>https://www.ufc.com/news/the-submissions-ufccom-2026-awards</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/the-submissions-ufccom-2026-awards</guid>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/062026-Murtazali-Magomedov-Reacts-GettyImages-2282554172.jpg?itok=_ohLaIuL" alt="The Submissions | UFC.com 2026 Awards" /></p>
-<p>Acknowledging The UFC’s Best Submissions Of The Year | Annual Thomas Gerbasi Staff Awards</p>
-<p>Category: News</p>]]></description>
     </item>
   </channel>
 </rss>

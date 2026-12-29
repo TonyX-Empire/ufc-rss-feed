@@ -3,9 +3,20 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-28T22:17:20.535363+00:00",
+  "last_build_date": "2026-12-29T06:54:43.489206+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Zuffa Boxing | Best Rounds Of The Year 2026",
+      "link": "https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026",
+      "pubDate": "Tue, 29 Dec 2026 00:59:00 GMT",
+      "published_at": "2026-12-29T00:59:00+00:00",
+      "description": "Recap Three Thrilling Rounds From 2026 As We Look Back On A Trio Of Spectacular Stanzas From Zuffa Boxing’s First Year.",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122826-hero-oscar-perez_GettyImages-2291393256.jpg?itok=x1Qwb_Zi",
+      "category": "Boxing",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing | Best Knockouts Of 2026",
       "link": "https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026",
@@ -29,14 +40,14 @@
       "source": "UFC"
     },
     {
-      "title": "Search results | UFC",
+      "title": "The Fighters | UFC.com 2026 Awards",
       "link": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
       "pubDate": "Fri, 25 Dec 2026 17:00:00 GMT",
       "published_at": "2026-12-25T17:00:00+00:00",
-      "description": "Latest UFC news: Search results | UFC",
-      "image": "",
-      "category": "UFC",
+      "description": "Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu",
+      "category": "News",
       "source": "UFC"
     },
     {
@@ -73,14 +84,14 @@
       "source": "UFC"
     },
     {
-      "title": "Search results | UFC",
+      "title": "The Knockouts | UFC.com 2026 Awards",
       "link": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
       "published_at": "2026-12-23T16:30:00+00:00",
-      "description": "Latest UFC news: Search results | UFC",
-      "image": "",
-      "category": "UFC",
+      "description": "Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD",
+      "category": "News",
       "source": "UFC"
     },
     {
@@ -92,17 +103,6 @@
       "description": "Recap A Fistful Of Fast Finishes From Zuffa Boxing’s First Year.",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/122226-hero-stevie-mckenna_GettyImages-2291338168.jpg?itok=3tcKN8xE",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "The Submissions | UFC.com 2026 Awards",
-      "link": "https://www.ufc.com/news/the-submissions-ufccom-2026-awards",
-      "guid": "https://www.ufc.com/news/the-submissions-ufccom-2026-awards",
-      "pubDate": "Tue, 22 Dec 2026 18:00:00 GMT",
-      "published_at": "2026-12-22T18:00:00+00:00",
-      "description": "Acknowledging The UFC’s Best Submissions Of The Year | Annual Thomas Gerbasi Staff Awards",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/062026-Murtazali-Magomedov-Reacts-GettyImages-2282554172.jpg?itok=_ohLaIuL",
-      "category": "News",
       "source": "UFC"
     }
   ]
