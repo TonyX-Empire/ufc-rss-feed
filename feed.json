@@ -3,9 +3,20 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-29T17:05:46.208597+00:00",
+  "last_build_date": "2026-12-29T23:24:22.902670+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Brady Hiestand | Out With The Old, In With The New",
+      "link": "https://www.ufc.com/news/brady-hiestand-out-old-new",
+      "guid": "https://www.ufc.com/news/brady-hiestand-out-old-new",
+      "pubDate": "Tue, 29 Dec 2026 17:52:00 GMT",
+      "published_at": "2026-12-29T17:52:00+00:00",
+      "description": "Brady Hiestand Reflects On Successful Return To Action, Discusses Goals For 2027",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122926-hero-brady-hiestand_GettyImages-2297315015.jpg?itok=QpG5eKIs",
+      "category": "News",
+      "source": "UFC"
+    },
     {
       "title": "Zuffa Boxing | Best Rounds Of The Year 2026",
       "link": "https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026",
@@ -84,25 +95,14 @@
       "source": "UFC"
     },
     {
-      "title": "Search results | UFC",
+      "title": "The Knockouts | UFC.com 2026 Awards",
       "link": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "guid": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
       "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
       "published_at": "2026-12-23T16:30:00+00:00",
-      "description": "Latest UFC news: Search results | UFC",
-      "image": "",
-      "category": "UFC",
-      "source": "UFC"
-    },
-    {
-      "title": "Zuffa Boxing | Top 5 Fastest KOs of 2026",
-      "link": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
-      "guid": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
-      "pubDate": "Tue, 22 Dec 2026 18:57:00 GMT",
-      "published_at": "2026-12-22T18:57:00+00:00",
-      "description": "Recap A Fistful Of Fast Finishes From Zuffa Boxing’s First Year.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/122226-hero-stevie-mckenna_GettyImages-2291338168.jpg?itok=3tcKN8xE",
-      "category": "Boxing",
+      "description": "Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD",
+      "category": "News",
       "source": "UFC"
     }
   ]
