@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-30T21:11:30.467589+00:00",
+  "last_build_date": "2026-12-31T05:58:59.912180+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Santiago Luna | Embracing The Ups And Downs",
+      "link": "https://www.ufc.com/news/santiago-luna-embracing-ups-and-downs",
+      "guid": "https://www.ufc.com/news/santiago-luna-embracing-ups-and-downs",
+      "pubDate": "Thu, 31 Dec 2026 00:12:00 GMT",
+      "published_at": "2026-12-31T00:12:00+00:00",
+      "description": "Promising Bantamweight Prospect Santiago Luna Talks Impact Of First Career Loss, Big Win Over Aleksandre Topuria, Readiness To Fight His Way To The Top Of the Division One-By-One",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/123026-hero-santiago-luna_GettyImages-2306233530.jpg?itok=hzpOODEl",
+      "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "Youssef Zalal Aching For A Chance To Compete",
+      "link": "https://www.ufc.com/news/youssef-zalal-aching-chance-compete",
+      "guid": "https://www.ufc.com/news/youssef-zalal-aching-chance-compete",
+      "pubDate": "Wed, 30 Dec 2026 23:47:00 GMT",
+      "published_at": "2026-12-30T23:47:00+00:00",
+      "description": "Ranked Featherweight Youssef Zalal Talks Impactful 2026, Struggles To Secure A Fight, And His Goals For 2027 And Beyond",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/123026-hero-youssef-zalal_GettyImages-2273157563.jpg?itok=Ok-ox83i",
+      "category": "News",
+      "source": "UFC"
+    },
     {
       "title": "Brady Hiestand | Out With The Old, In With The New",
       "link": "https://www.ufc.com/news/brady-hiestand-out-old-new",
@@ -81,28 +103,6 @@
       "description": "Undefeated Former World Champion Richardson Hitchins vs New Jersey Native Julian Rodriguez Headlines Zuffa Boxing 16 At Borgata Hotel Casino & Spa. Tickets On Sale December 30",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/zuffa-boxing-16-main-event-bout-announcement-clean.jpg?itok=RAagMg2R",
       "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "Zuffa Boxing | Comebacks Of The Year 2026",
-      "link": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
-      "guid": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
-      "pubDate": "Wed, 23 Dec 2026 17:56:00 GMT",
-      "published_at": "2026-12-23T17:56:00+00:00",
-      "description": "We Bring You A Hat-Trick Of Come-From-Behind Victories As A Trio Of Fighters Turned Imminent Defeat Into Glorious Victory Inside The Zuffa Boxing Ring.",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-chev-clarke_GettyImages-2291374434.jpg?itok=tUQcs1QQ",
-      "category": "Boxing",
-      "source": "UFC"
-    },
-    {
-      "title": "The Knockouts | UFC.com 2026 Awards",
-      "link": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
-      "guid": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
-      "pubDate": "Wed, 23 Dec 2026 16:30:00 GMT",
-      "published_at": "2026-12-23T16:30:00+00:00",
-      "description": "Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/082926-Song-Yadong-Reacts-thumbnail-GettyImages-2292564691.jpg?itok=pDxyWTMD",
-      "category": "News",
       "source": "UFC"
     }
   ]
