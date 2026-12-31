@@ -3,9 +3,31 @@
   "source_url": "https://www.ufc.com/trending/all",
   "feed_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.xml",
   "json_url": "https://tonyx-empire.github.io/ufc-rss-feed/feed.json",
-  "last_build_date": "2026-12-31T14:19:27.042157+00:00",
+  "last_build_date": "2026-12-31T21:17:42.542102+00:00",
   "item_count": 9,
   "items": [
+    {
+      "title": "Elijah Smith Wants To Remove Any Doubts In 2027",
+      "link": "https://www.ufc.com/news/elijah-smith-wants-remove-any-doubts-2027",
+      "guid": "https://www.ufc.com/news/elijah-smith-wants-remove-any-doubts-2027",
+      "pubDate": "Thu, 31 Dec 2026 19:18:00 GMT",
+      "published_at": "2026-12-31T19:18:00+00:00",
+      "description": "DWCS Grad Elijah Smith Reflects On Successful Year Inside The Octagon, Makes Intentions For New Year Known",
+      "image": "https://www.ufc.com/s3/files/styles/card/s3/2026-12/123126-hero-elijah-smith_GettyImages-2266541922.jpg?itok=XM4RcNF_",
+      "category": "News",
+      "source": "UFC"
+    },
+    {
+      "title": "Zuffa Boxing | Best Fights Of 2026",
+      "link": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
+      "guid": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
+      "pubDate": "Thu, 31 Dec 2026 18:57:00 GMT",
+      "published_at": "2026-12-31T18:57:00+00:00",
+      "description": "Take A Look Back At A Fistful Of Fantastic Fights From Zuffa Boxing’s First Year.",
+      "image": "https://ufc.com/images/styles/card/s3/2026-12/122926-hero-serhii-bohachuk_GettyImages-2291398742.jpg?itok=TJk72nr3",
+      "category": "Boxing",
+      "source": "UFC"
+    },
     {
       "title": "Santiago Luna | Embracing The Ups And Downs",
       "link": "https://www.ufc.com/news/santiago-luna-embracing-ups-and-downs",
@@ -81,28 +103,6 @@
       "description": "Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards",
       "image": "https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu",
       "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "The Fights | UFC.com 2026 Awards",
-      "link": "https://www.ufc.com/news/the-fights-ufccom-2026-awards",
-      "guid": "https://www.ufc.com/news/the-fights-ufccom-2026-awards",
-      "pubDate": "Thu, 24 Dec 2026 16:00:00 GMT",
-      "published_at": "2026-12-24T16:00:00+00:00",
-      "description": "Three Contests And Two Fighters Dominated The Voting | Annual Thomas Gerbasi UFC Staff Awards",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/061426-Justin-Gaethje-Punch-GettyImages-2281638057_0.jpg?itok=2Mua2KHw",
-      "category": "News",
-      "source": "UFC"
-    },
-    {
-      "title": "Zuffa Boxing Heads To Atlantic City On Friday, February 5 Live On Paramount+",
-      "link": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
-      "guid": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
-      "pubDate": "Wed, 23 Dec 2026 22:00:00 GMT",
-      "published_at": "2026-12-23T22:00:00+00:00",
-      "description": "Undefeated Former World Champion Richardson Hitchins vs New Jersey Native Julian Rodriguez Headlines Zuffa Boxing 16 At Borgata Hotel Casino & Spa. Tickets On Sale December 30",
-      "image": "https://ufc.com/images/styles/card/s3/2026-12/zuffa-boxing-16-main-event-bout-announcement-clean.jpg?itok=RAagMg2R",
-      "category": "Boxing",
       "source": "UFC"
     }
   ]
