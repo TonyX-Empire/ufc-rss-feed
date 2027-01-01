@@ -5,8 +5,18 @@
     <link>https://www.ufc.com/trending/all</link>
     <description>Flux RSS non officiel enrichi des dernières actualités UFC.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:15:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:27:28 GMT</lastBuildDate>
     <atom:link href="https://tonyx-empire.github.io/ufc-rss-feed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The 10 | Let’s Get It Started!</title>
+      <link>https://www.ufc.com/news/the-10-lets-get-it-started</link>
+      <guid isPermaLink="true">https://www.ufc.com/news/the-10-lets-get-it-started</guid>
+      <pubDate>Fri, 01 Jan 2027 20:22:00 GMT</pubDate>
+      <category>News</category>
+      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2027-01/111326-Joshua-Van-Manel-Kape-GettyImages-2305012895.jpg?itok=5nhF4lD_" alt="The 10 | Let’s Get It Started!" /></p>
+<p>Highlighting The Most Interesting Fights To Open The Year Inside The Octagon</p>
+<p>Category: News</p>]]></description>
+    </item>
     <item>
       <title>Elijah Smith Wants To Remove Any Doubts In 2027</title>
       <link>https://www.ufc.com/news/elijah-smith-wants-remove-any-doubts-2027</link>
@@ -86,16 +96,6 @@
       <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122326-hero-alexander-vastro_GettyImages-2304578370.jpg?itok=jbQsYNz4" alt="Zuffa Boxing | Biggest Upsets Of 2026" /></p>
 <p>We Take A Look Back At Some Of Zuffa Boxing’s Biggest Upset Victories Of 2026.</p>
 <p>Category: Boxing</p>]]></description>
-    </item>
-    <item>
-      <title>The Fighters | UFC.com 2026 Awards</title>
-      <link>https://www.ufc.com/news/fighters-ufccom-2026-awards</link>
-      <guid isPermaLink="true">https://www.ufc.com/news/fighters-ufccom-2026-awards</guid>
-      <pubDate>Fri, 25 Dec 2026 17:00:00 GMT</pubDate>
-      <category>News</category>
-      <description><![CDATA[<p><img src="https://ufc.com/images/styles/card/s3/2026-12/122326-hero-joshua-van.jpg?itok=jlmRWewu" alt="The Fighters | UFC.com 2026 Awards" /></p>
-<p>Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards</p>
-<p>Category: News</p>]]></description>
     </item>
   </channel>
 </rss>
